@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Vin till kalkon med kastanjefyllning"
-description: "Ugnsstekt kalkon med kastanjefyllning, lingonsås och ugnsbakade rotfrukter är en klassisk höstfesträtt som kräver ett vin med fruktighet, syra och tillräcklig kropp för att binda ihop allt."
+title: "Vin till kalkon – med kastanjefyllning och lingon"
+description: "Vilket vin passar till kalkon? Ugnsstekt kalkon med kastanjefyllning, lingonsås och ugnsbakade rotfrukter är en klassisk höstfesträtt som kräver ett vin med fruktighet, syra och tillräcklig kropp för att binda ihop allt."
 lead: "Ugnsstekt kalkon med kastanjefyllning, lingonsås och ugnsbakade rotfrukter är en klassisk höstfesträtt som kräver ett vin med fruktighet, syra och tillräcklig kropp för att binda ihop allt."
 date: 2026-09-25
 category: Kött

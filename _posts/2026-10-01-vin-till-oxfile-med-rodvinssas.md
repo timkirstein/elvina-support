@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Vin till oxfilé med rödvinssås"
-description: "Stekt oxfilé med rödvinssås, champinjoner och potatisgratäng är en klassisk festrätt med mört kött och en kraftig sås som kräver ett vin med struktur och mogna tanniner."
+title: "Vin till oxfilé – med rödvinssås och potatisgratäng"
+description: "Vilket vin passar till oxfilé? Stekt oxfilé med rödvinssås, champinjoner och potatisgratäng är en klassisk festrätt med mört kött och en kraftig sås som kräver ett vin med struktur och mogna tanniner."
 lead: "Stekt oxfilé med rödvinssås, champinjoner och potatisgratäng är en klassisk festrätt med mört kött och en kraftig sås som kräver ett vin med struktur och mogna tanniner."
 date: 2026-10-01
 category: Kött

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Vin till taco"
-description: "Taco kombinerar kryddor, syra från salsa och rikedom från gräddfil i en rätt som passar överraskande bra till ett fruktigt rött vin eller ett aromatiskt vitt vin."
+title: "Vin till tacos"
+description: "Vilket vin passar till tacos? Tacos kombinerar kryddor, syra från salsa och rikedom från gräddfil i en rätt som passar överraskande bra till ett fruktigt rött vin eller ett aromatiskt vitt vin."
 lead: "Taco kombinerar kryddor, syra från salsa och rikedom från gräddfil i en rätt som passar överraskande bra till ett fruktigt rött vin eller ett aromatiskt vitt vin."
 date: 2026-01-14
 category: Vardagsmat
@@ -12,7 +12,7 @@ hero:
   alt: "taco på ett träbord"
   caption: "Tacofredag – folkets favoritmiddag förtjänar rätt glas"
 ---
-**Kort svar:** fruktig profil, måttlig syra och lätt till medelfyllig kropp är vad du bör leta efter i vin till taco.
+**Kort svar:** fruktig profil, måttlig syra och lätt till medelfyllig kropp är vad du bör leta efter i vin till tacos.
 
 Taco med köttfärs är en av de mest älskade fredagsmiddagarna, och det är lätt att förstå varför: det är snabbt, smakrikt och socialt. Men vinvalet till taco är faktiskt lite krävande – kryddorna, salsans syra och gräddfilens fett skapar en komplex smakprofil som inte alla viner hanterar lika bra. Som tur är finns det enkla val som fungerar utmärkt.
 
