@@ -1,116 +1,6 @@
 [
   {
-    "dish": "kokta kräftor med dill, västerbottenpaj och knäckebröd",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "",
-    "meta": {
-      "homeCountry": "Spanien"
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Villa Dauga Albariño 2025",
-        "producer": null,
-        "grape": "Albariño",
-        "region": "Galicien",
-        "country": "Spanien",
-        "price": 129,
-        "code": "sb_33437459",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Les Fumées Blanches Sauvignon Blanc 2025",
-        "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": null,
-        "country": "Frankrike",
-        "price": 107,
-        "code": "sb_28402",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Folklore Albariño 2025",
-        "producer": null,
-        "grape": "Albariño",
-        "region": "Galicien",
-        "country": "Spanien",
-        "price": 129,
-        "code": "sb_4263261",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Orballo Albariño 2024",
-        "producer": null,
-        "grape": "Albariño",
-        "region": "Galicien",
-        "country": "Spanien",
-        "price": 145,
-        "code": "sb_272120",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Lagar de Cervera Albariño 2025",
-        "producer": null,
-        "grape": "Albariño",
-        "region": "Galicien",
-        "country": "Spanien",
-        "price": 189,
-        "code": "sb_64606123",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Jean-Marie Reverdy & Fils Sauvignon Blanc 2025",
-        "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": "Loiredalen",
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_1192142",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Jean Biecher Riesling Réserve 2025",
-        "producer": null,
-        "grape": "Riesling",
-        "region": "Alsace",
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_300827",
-        "description": null
-      },
-      {
-        "score": 0.7601,
-        "wineType": "Rosévin",
-        "name": "Ramón Bilbao Rosado 2025",
-        "producer": null,
-        "grape": null,
-        "region": "Rioja",
-        "country": "Spanien",
-        "price": 129,
-        "code": "sb_62402397",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "ugnsbakad lax med citron, dill och kokt potatis",
+    "dish": "lax med hollandaisesås och kokt potatis",
     "http": "200",
     "success": true,
     "status": null,
@@ -122,7 +12,7 @@
     "sponsored": null,
     "recommendations": [
       {
-        "score": 0.9243,
+        "score": 0.9367,
         "wineType": "Hvitvin",
         "name": "Les Fumées Blanches Sauvignon Blanc 2025",
         "producer": null,
@@ -134,7 +24,7 @@
         "description": null
       },
       {
-        "score": 0.9243,
+        "score": 0.9367,
         "wineType": "Hvitvin",
         "name": "Jean-Marie Reverdy & Fils Sauvignon Blanc 2025",
         "producer": null,
@@ -146,7 +36,19 @@
         "description": null
       },
       {
-        "score": 0.9243,
+        "score": 0.9367,
+        "wineType": "Hvitvin",
+        "name": "Wongraven Morgenstern Riesling 2024",
+        "producer": null,
+        "grape": "Riesling",
+        "region": "Pfalz",
+        "country": "Tyskland",
+        "price": 169,
+        "code": "sb_24628566",
+        "description": null
+      },
+      {
+        "score": 0.9367,
         "wineType": "Hvitvin",
         "name": "Jean Biecher Riesling Réserve 2025",
         "producer": null,
@@ -158,7 +60,7 @@
         "description": null
       },
       {
-        "score": 0.9243,
+        "score": 0.9367,
         "wineType": "Hvitvin",
         "name": "Brochet Facile Sauvignon Blanc 2025",
         "producer": null,
@@ -170,7 +72,7 @@
         "description": null
       },
       {
-        "score": 0.9243,
+        "score": 0.9367,
         "wineType": "Hvitvin",
         "name": "La Désirée Chardonnay 2025",
         "producer": null,
@@ -182,7 +84,7 @@
         "description": null
       },
       {
-        "score": 0.9243,
+        "score": 0.9367,
         "wineType": "Hvitvin",
         "name": "La Gascogne par Alain Brumont Sauvignon Blanc Gros Manseng 2025",
         "producer": null,
@@ -194,7 +96,1315 @@
         "description": null
       },
       {
-        "score": 0.9243,
+        "score": 0.9367,
+        "wineType": "Hvitvin",
+        "name": "L Chardonnay Organic 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Languedoc-Roussillon",
+        "country": "Frankrike",
+        "price": 115,
+        "code": "sb_49444901",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "ugnsbakad fläskfilé med gräddsås och potatis",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Blason de Bourgogne Mâcon-Villages Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_396891",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Bourgogne Chardonnay Maurice Gentilhomme 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_42832900",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Coteaux Bourguignons Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_742846",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Lepont & Fils Petit Chablis 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 139,
+        "code": "sb_54414989",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Francois Martenot Bourgogne Cuvée Prestige Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 139,
+        "code": "sb_619839",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Patriarche Bourgogne Chardonnay Cuvée des Visitandines 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 139,
+        "code": "sb_978958",
+        "description": null
+      },
+      {
+        "score": 0.9007,
+        "wineType": "Rødvin",
+        "name": "Beaujolais Royal",
+        "producer": null,
+        "grape": "Gamay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_3033",
+        "description": null
+      },
+      {
+        "score": 0.875,
+        "wineType": "Hvitvin",
+        "name": "Toscana Vermentino Casanova della Spinetta 2025",
+        "producer": null,
+        "grape": "Vermentino",
+        "region": "Toscana",
+        "country": "Italien",
+        "price": 219,
+        "code": "sb_14618555",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "sushi med lax, tonfisk och räkor, soja, wasabi och inlagd ingefära",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Les Fumées Blanches Sauvignon Blanc 2025",
+        "producer": null,
+        "grape": "Sauvignon blanc",
+        "region": null,
+        "country": "Frankrike",
+        "price": 107,
+        "code": "sb_28402",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Jean-Marie Reverdy & Fils Sauvignon Blanc 2025",
+        "producer": null,
+        "grape": "Sauvignon blanc",
+        "region": "Loiredalen",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_1192142",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Wongraven Morgenstern Riesling 2024",
+        "producer": null,
+        "grape": "Riesling",
+        "region": "Pfalz",
+        "country": "Tyskland",
+        "price": 169,
+        "code": "sb_24628566",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Riesling Réserve 2025",
+        "producer": null,
+        "grape": "Riesling",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_300827",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Brochet Facile Sauvignon Blanc 2025",
+        "producer": null,
+        "grape": "Sauvignon blanc",
+        "region": null,
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_631120",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "La Gascogne par Alain Brumont Sauvignon Blanc Gros Manseng 2025",
+        "producer": null,
+        "grape": "Gros manseng",
+        "region": "Frankrike sydväst",
+        "country": "Frankrike",
+        "price": 115,
+        "code": "sb_47905",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Pinot Gris Organic Réserve 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 117,
+        "code": "sb_852834",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Riesling Organic Réserve 2025",
+        "producer": null,
+        "grape": "Riesling",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_16465",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "råbiff med äggula, kapris, rödlök, rödbetor och pommes frites",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9206,
+        "wineType": "Rødvin",
+        "name": "Beaujolais Royal",
+        "producer": null,
+        "grape": "Gamay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_3033",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Rødvin",
+        "name": "Ropiteau Pinot Noir Grande Réserve 2025",
+        "producer": null,
+        "grape": "Pinot noir",
+        "region": "Languedoc-Roussillon",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_54643722",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Rødvin",
+        "name": "Mas Louise 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_540658",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Rødvin",
+        "name": "Beaujolais-Villages 2024",
+        "producer": null,
+        "grape": "Gamay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_20034",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Rødvin",
+        "name": "Beaujolais Splendeur Nature organic Mommessin 2025",
+        "producer": null,
+        "grape": "Gamay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 139,
+        "code": "sb_47303753",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Rødvin",
+        "name": "Belleruche Côtes-du-Rhône Chapoutier 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 139,
+        "code": "sb_968981",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Rødvin",
+        "name": "Tissot & Potel La Sixième Côte Pinot noir 2025",
+        "producer": null,
+        "grape": "Pinot noir",
+        "region": "Jura",
+        "country": "Frankrike",
+        "price": 145,
+        "code": "sb_24693007",
+        "description": null
+      },
+      {
+        "score": 0.9195170426971334,
+        "wineType": "Rødvin",
+        "name": "Villa Wolf Pinot Noir 2024",
+        "producer": null,
+        "grape": "Pinot noir",
+        "region": "Pfalz",
+        "country": "Tyskland",
+        "price": 139,
+        "code": "sb_1156246",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "lammstek med vitlök och rosmarin, rödvinssås och potatisgratäng",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9329845407971136,
+        "wineType": "Rødvin",
+        "name": "Château Juvenal Les Garrigues 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 105,
+        "code": "sb_24563011",
+        "description": null
+      },
+      {
+        "score": 0.9329845407971136,
+        "wineType": "Rødvin",
+        "name": "Mas Louise 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_540658",
+        "description": null
+      },
+      {
+        "score": 0.9329845407971136,
+        "wineType": "Rødvin",
+        "name": "Nº 11 Chianti Riserva By König & Brolin 2021",
+        "producer": null,
+        "grape": "Sangiovese",
+        "region": "Toscana",
+        "country": "Italien",
+        "price": 119,
+        "code": "sb_44027825",
+        "description": null
+      },
+      {
+        "score": 0.9329845407971136,
+        "wineType": "Rødvin",
+        "name": "Belleruche Côtes-du-Rhône Chapoutier 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 139,
+        "code": "sb_968981",
+        "description": null
+      },
+      {
+        "score": 0.9329845407971136,
+        "wineType": "Rødvin",
+        "name": "Cairanne Domaine Catherine le Goeuil 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 179,
+        "code": "sb_65330555",
+        "description": null
+      },
+      {
+        "score": 0.9329845407971136,
+        "wineType": "Rødvin",
+        "name": "Château de la Vieille Chapelle 2021",
+        "producer": null,
+        "grape": "Merlot",
+        "region": "Bordeaux",
+        "country": "Frankrike",
+        "price": 219,
+        "code": "sb_48490050",
+        "description": null
+      },
+      {
+        "score": 0.9305831609432519,
+        "wineType": "Rødvin",
+        "name": "Domaine du Vieux Lazaret Châteauneuf-du-Pape 2024",
+        "producer": null,
+        "grape": "Cinsault",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 289,
+        "code": "sb_19388",
+        "description": null
+      },
+      {
+        "score": 0.9305775165317427,
+        "wineType": "Rødvin",
+        "name": "Vino Nobile di Montepulciano Riserva 2021",
+        "producer": null,
+        "grape": "Prugnolo gentile",
+        "region": "Toscana",
+        "country": "Italien",
+        "price": 299,
+        "code": "sb_24608969",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "hummersoppa med grädde och konjak",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9343,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Riesling Réserve 2025",
+        "producer": null,
+        "grape": "Riesling",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_300827",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Pinot Gris Organic Réserve 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 117,
+        "code": "sb_852834",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Riesling Organic Réserve 2025",
+        "producer": null,
+        "grape": "Riesling",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_16465",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": "Hvitvin",
+        "name": "Pinot Gris Premium Réserve 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_2191",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": "Hvitvin",
+        "name": "Petite Orange Pinot Gris 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_24678949",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": "Hvitvin",
+        "name": "Blason de Bourgogne Mâcon-Villages Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_396891",
+        "description": null
+      },
+      {
+        "score": 0.9343,
+        "wineType": "Hvitvin",
+        "name": "Coteaux Bourguignons Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_742846",
+        "description": null
+      },
+      {
+        "score": 0.7601,
+        "wineType": "Rosévin",
+        "name": "Maison Blanche Rosé 2025",
+        "producer": null,
+        "grape": null,
+        "region": "Korsika",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_61391475",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "pasta med salsiccia, tomat och fänkål",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Italien"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9193,
+        "wineType": "Rødvin",
+        "name": "Rånäs Slott Ricossa Piemonte Barbera 2023",
+        "producer": null,
+        "grape": "Barbera",
+        "region": "Piemonte",
+        "country": "Italien",
+        "price": 139,
+        "code": "sb_24685989",
+        "description": null
+      },
+      {
+        "score": 0.9193,
+        "wineType": "Rødvin",
+        "name": "Barbera d'Alba Superiore Luigi Pira 2023",
+        "producer": null,
+        "grape": "Barbera",
+        "region": "Piemonte",
+        "country": "Italien",
+        "price": 250,
+        "code": "sb_56829612",
+        "description": null
+      },
+      {
+        "score": 0.918398780051889,
+        "wineType": "Rødvin",
+        "name": "Villarini Nero d'Avola 2025",
+        "producer": null,
+        "grape": "Nero d'avola",
+        "region": "Sicilien",
+        "country": "Italien",
+        "price": 119,
+        "code": "sb_1198146",
+        "description": null
+      },
+      {
+        "score": 0.9174302004006891,
+        "wineType": "Rødvin",
+        "name": "Cirelli Montepulciano d'Abruzzo 2025",
+        "producer": null,
+        "grape": "Montepulciano",
+        "region": "Abruzzerna",
+        "country": "Italien",
+        "price": 179,
+        "code": "sb_40597059",
+        "description": null
+      },
+      {
+        "score": 0.9174302004006891,
+        "wineType": "Rødvin",
+        "name": "Claré J.C. Langhe Nebbiolo 2025",
+        "producer": null,
+        "grape": "Nebbiolo",
+        "region": "Piemonte",
+        "country": "Italien",
+        "price": 179,
+        "code": "sb_64768403",
+        "description": null
+      },
+      {
+        "score": 0.9168583673583536,
+        "wineType": "Rødvin",
+        "name": "Frasca Barbera d'Asti 2024",
+        "producer": null,
+        "grape": "Barbera",
+        "region": "Piemonte",
+        "country": "Italien",
+        "price": 179,
+        "code": "sb_62855959",
+        "description": null
+      },
+      {
+        "score": 0.9161617698660737,
+        "wineType": "Rødvin",
+        "name": "Barbera d'Asti Terre S.R.L. 2024",
+        "producer": null,
+        "grape": "Barbera",
+        "region": "Piemonte",
+        "country": "Italien",
+        "price": 119,
+        "code": "sb_7555517",
+        "description": null
+      },
+      {
+        "score": 0.87185,
+        "wineType": "Hvitvin",
+        "name": "Derthona La Colombera 2024",
+        "producer": null,
+        "grape": "Timorasso",
+        "region": "Piemonte",
+        "country": "Italien",
+        "price": 199,
+        "code": "sb_31835226",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "pasta carbonara med guanciale, äggula och pecorino",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Italien"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Zecci Verdicchio dei Castelli di Jesi Classico Organic 2024",
+        "producer": null,
+        "grape": "Verdicchio",
+        "region": "Marche",
+        "country": "Italien",
+        "price": 119,
+        "code": "sb_434053",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Poggiotondo Vermentino Delle Conchiglie 2025",
+        "producer": null,
+        "grape": "Vermentino",
+        "region": "Toscana",
+        "country": "Italien",
+        "price": 129,
+        "code": "sb_52823167",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Vermentino di Sardegna Arenu 2025",
+        "producer": null,
+        "grape": "Vermentino",
+        "region": "Sardinien",
+        "country": "Italien",
+        "price": 150,
+        "code": "sb_46449960",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Montelapio Fiano di Avellino Villa Matilde 2025",
+        "producer": null,
+        "grape": "Fiano",
+        "region": "Kampanien",
+        "country": "Italien",
+        "price": 172,
+        "code": "sb_24449377",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Misco Verdicchio dei Castelli di Jesi Classico Sup Tenuta di Tavignano 2024",
+        "producer": null,
+        "grape": "Verdicchio",
+        "region": "Marche",
+        "country": "Italien",
+        "price": 189,
+        "code": "sb_66866383",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Andrea Felici Verdicchio dei Castelli di Jesi 2024",
+        "producer": null,
+        "grape": "Verdicchio",
+        "region": "Marche",
+        "country": "Italien",
+        "price": 191,
+        "code": "sb_24567856",
+        "description": null
+      },
+      {
+        "score": 0.9218,
+        "wineType": "Hvitvin",
+        "name": "Le Busche Chardonnay Umani Ronchi 2023",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Marche",
+        "country": "Italien",
+        "price": 199,
+        "code": "sb_59732373",
+        "description": null
+      },
+      {
+        "score": 0.8874094209098414,
+        "wineType": "Rødvin",
+        "name": "Cortado Domaine de Majas 2025",
+        "producer": null,
+        "grape": "Pinot noir",
+        "region": "Languedoc-Roussillon",
+        "country": "Frankrike",
+        "price": 167,
+        "code": "sb_24704183",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "kycklinggryta med grädde, champinjoner och ris",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Domaine Pellé Menetou-Salon Morogues 2024",
+        "producer": null,
+        "grape": "Sauvignon blanc",
+        "region": "Loiredalen",
+        "country": "Frankrike",
+        "price": 249,
+        "code": "sb_60181699",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Blason de Bourgogne Mâcon-Villages Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_396891",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Bramito della Sala Chardonnay 2024",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Umbrien",
+        "country": "Italien",
+        "price": 259,
+        "code": "sb_24455591",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Bourgogne Chardonnay Maurice Gentilhomme 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_42832900",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Coteaux Bourguignons Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_742846",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Patriarche Bourgogne Chardonnay Cuvée des Visitandines 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 139,
+        "code": "sb_978958",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Clotilde Davenne Bourgogne Blanc 2024",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 169,
+        "code": "sb_560688",
+        "description": null
+      },
+      {
+        "score": 0.9206,
+        "wineType": "Hvitvin",
+        "name": "Côtes du Jura Chardonnay 2023",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Jura",
+        "country": "Frankrike",
+        "price": 169,
+        "code": "sb_711651",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "jordärtskockssoppa med rostade hasselnötter",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Pinot Gris Organic Réserve 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 117,
+        "code": "sb_852834",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Bourgogne Chardonnay Maurice Gentilhomme 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_42832900",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Bramito della Sala Chardonnay 2024",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Umbrien",
+        "country": "Italien",
+        "price": 259,
+        "code": "sb_24455591",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Turckheim Pinot Gris Réserve 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_758183",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Pinot Gris Premium Réserve 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_2191",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Petite Orange Pinot Gris 2025",
+        "producer": null,
+        "grape": "Pinot gris",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_24678949",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Blason de Bourgogne Mâcon-Villages Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_396891",
+        "description": null
+      },
+      {
+        "score": 0.9181999999999999,
+        "wineType": "Hvitvin",
+        "name": "Coteaux Bourguignons Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_742846",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "biff Rydberg med oxfilé, stekt potatis, lök, äggula och senapsgrädde",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "Château Juvenal Les Garrigues 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 105,
+        "code": "sb_24563011",
+        "description": null
+      },
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "Réserve de Bonpas Côtes-du-Rhône 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_670404",
+        "description": null
+      },
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "Marqués de Riscal Reserva 2021",
+        "producer": null,
+        "grape": "Tempranillo",
+        "region": "Rioja",
+        "country": "Spanien",
+        "price": 199,
+        "code": "sb_1869",
+        "description": null
+      },
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "Paul Jaboulet Parallèle 45 Rouge 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_14663",
+        "description": null
+      },
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "Château de Seguin 2024",
+        "producer": null,
+        "grape": "Merlot",
+        "region": "Bordeaux",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_15310",
+        "description": null
+      },
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "Château Bonnet Rouge 2021",
+        "producer": null,
+        "grape": "Cabernet sauvignon",
+        "region": "Bordeaux",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_38138657",
+        "description": null
+      },
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "ChateauBriand Bordeaux 2016",
+        "producer": null,
+        "grape": "Merlot",
+        "region": "Bordeaux",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_45330546",
+        "description": null
+      },
+      {
+        "score": 0.9318,
+        "wineType": "Rødvin",
+        "name": "Le Bâtard de Bordeaux 2015",
+        "producer": null,
+        "grape": "Cabernet sauvignon",
+        "region": "Bordeaux",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_53663193",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "gulaschsoppa med nötkött, paprika och potatis",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Château Juvenal Les Garrigues 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 105,
+        "code": "sb_24563011",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Réserve de Bonpas Côtes-du-Rhône 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_670404",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Paul Jaboulet Parallèle 45 Rouge 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_14663",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Gabriel Meffre Côtes-du-Rhône Terra 2025",
+        "producer": null,
+        "grape": "Cinsault",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_785439",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Mas Louise 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_540658",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Côtes du Rhône Saint-Esprit 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_541765",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Syrah Exploration Collines Rhodaniennes Organic 2025",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_66494583",
+        "description": null
+      },
+      {
+        "score": 0.9138,
+        "wineType": "Rødvin",
+        "name": "Navaherreros Garnacha 2024",
+        "producer": null,
+        "grape": "Garnacha",
+        "region": "Madrid",
+        "country": "Spanien",
+        "price": 217,
+        "code": "sb_18204519",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "ugnsbakad röding med citron, smör och dill",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9267,
+        "wineType": "Hvitvin",
+        "name": "Les Fumées Blanches Sauvignon Blanc 2025",
+        "producer": null,
+        "grape": "Sauvignon blanc",
+        "region": null,
+        "country": "Frankrike",
+        "price": 107,
+        "code": "sb_28402",
+        "description": null
+      },
+      {
+        "score": 0.9267,
+        "wineType": "Hvitvin",
+        "name": "Jean-Marie Reverdy & Fils Sauvignon Blanc 2025",
+        "producer": null,
+        "grape": "Sauvignon blanc",
+        "region": "Loiredalen",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_1192142",
+        "description": null
+      },
+      {
+        "score": 0.9267,
+        "wineType": "Hvitvin",
+        "name": "Jean Biecher Riesling Réserve 2025",
+        "producer": null,
+        "grape": "Riesling",
+        "region": "Alsace",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_300827",
+        "description": null
+      },
+      {
+        "score": 0.9267,
+        "wineType": "Hvitvin",
+        "name": "Brochet Facile Sauvignon Blanc 2025",
+        "producer": null,
+        "grape": "Sauvignon blanc",
+        "region": null,
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_631120",
+        "description": null
+      },
+      {
+        "score": 0.9267,
+        "wineType": "Hvitvin",
+        "name": "La Désirée Chardonnay 2025",
+        "producer": null,
+        "grape": "Chardonnay",
+        "region": "Loiredalen",
+        "country": "Frankrike",
+        "price": 115,
+        "code": "sb_22175826",
+        "description": null
+      },
+      {
+        "score": 0.9267,
+        "wineType": "Hvitvin",
+        "name": "La Gascogne par Alain Brumont Sauvignon Blanc Gros Manseng 2025",
+        "producer": null,
+        "grape": "Gros manseng",
+        "region": "Frankrike sydväst",
+        "country": "Frankrike",
+        "price": 115,
+        "code": "sb_47905",
+        "description": null
+      },
+      {
+        "score": 0.9267,
         "wineType": "Hvitvin",
         "name": "L Chardonnay Organic 2025",
         "producer": null,
@@ -206,7 +1416,7 @@
         "description": null
       },
       {
-        "score": 0.8931,
+        "score": 0.8938999999999999,
         "wineType": "Hvitvin",
         "name": "Sandstein Riesling trocken 2025",
         "producer": null,
@@ -220,7 +1430,7 @@
     ]
   },
   {
-    "dish": "kallrökt lax med citron, pepparrotskräm och rostat bröd",
+    "dish": "bouillabaisse med fisk, skaldjur, saffran och rouille",
     "http": "200",
     "success": true,
     "status": null,
@@ -232,209 +1442,99 @@
     "sponsored": null,
     "recommendations": [
       {
-        "score": 0.9343,
+        "score": 0.9217,
         "wineType": "Hvitvin",
-        "name": "Les Fumées Blanches Sauvignon Blanc 2025",
-        "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": null,
-        "country": "Frankrike",
-        "price": 107,
-        "code": "sb_28402",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Jean-Marie Reverdy & Fils Sauvignon Blanc 2025",
-        "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": "Loiredalen",
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_1192142",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Wongraven Morgenstern Riesling 2024",
-        "producer": null,
-        "grape": "Riesling",
-        "region": "Pfalz",
-        "country": "Tyskland",
-        "price": 169,
-        "code": "sb_24628566",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Jean Biecher Riesling Réserve 2025",
-        "producer": null,
-        "grape": "Riesling",
-        "region": "Alsace",
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_300827",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "Brochet Facile Sauvignon Blanc 2025",
-        "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": null,
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_631120",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "La Désirée Chardonnay 2025",
-        "producer": null,
-        "grape": "Chardonnay",
-        "region": "Loiredalen",
-        "country": "Frankrike",
-        "price": 115,
-        "code": "sb_22175826",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "La Gascogne par Alain Brumont Sauvignon Blanc Gros Manseng 2025",
-        "producer": null,
-        "grape": "Gros manseng",
-        "region": "Frankrike sydväst",
-        "country": "Frankrike",
-        "price": 115,
-        "code": "sb_47905",
-        "description": null
-      },
-      {
-        "score": 0.9343,
-        "wineType": "Hvitvin",
-        "name": "L Chardonnay Organic 2025",
+        "name": "Michel & Tina Gassier Les Cistes Chardonnay 2025",
         "producer": null,
         "grape": "Chardonnay",
         "region": "Languedoc-Roussillon",
         "country": "Frankrike",
-        "price": 115,
-        "code": "sb_49444901",
-        "description": null
-      }
-    ]
-  },
-  {
-    "dish": "varmrökt lax med potatissallad och citron",
-    "http": "200",
-    "success": true,
-    "status": null,
-    "questions": null,
-    "introText": "",
-    "meta": {
-      "homeCountry": "Frankrike"
-    },
-    "sponsored": null,
-    "recommendations": [
-      {
-        "score": 0.9330999999999999,
-        "wineType": "Hvitvin",
-        "name": "Les Fumées Blanches Sauvignon Blanc 2025",
-        "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": null,
-        "country": "Frankrike",
-        "price": 107,
-        "code": "sb_28402",
+        "price": 120,
+        "code": "sb_55482755",
         "description": null
       },
       {
-        "score": 0.9330999999999999,
+        "score": 0.9216029471995107,
         "wineType": "Hvitvin",
-        "name": "Jean-Marie Reverdy & Fils Sauvignon Blanc 2025",
+        "name": "Maison Vialade Languedoc Organic 2024",
         "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": "Loiredalen",
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_1192142",
-        "description": null
-      },
-      {
-        "score": 0.9330999999999999,
-        "wineType": "Hvitvin",
-        "name": "Wongraven Morgenstern Riesling 2024",
-        "producer": null,
-        "grape": "Riesling",
-        "region": "Pfalz",
-        "country": "Tyskland",
-        "price": 169,
-        "code": "sb_24628566",
-        "description": null
-      },
-      {
-        "score": 0.9330999999999999,
-        "wineType": "Hvitvin",
-        "name": "Jean Biecher Riesling Réserve 2025",
-        "producer": null,
-        "grape": "Riesling",
-        "region": "Alsace",
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_300827",
-        "description": null
-      },
-      {
-        "score": 0.9330999999999999,
-        "wineType": "Hvitvin",
-        "name": "Brochet Facile Sauvignon Blanc 2025",
-        "producer": null,
-        "grape": "Sauvignon blanc",
-        "region": null,
-        "country": "Frankrike",
-        "price": 109,
-        "code": "sb_631120",
-        "description": null
-      },
-      {
-        "score": 0.9330999999999999,
-        "wineType": "Hvitvin",
-        "name": "La Désirée Chardonnay 2025",
-        "producer": null,
-        "grape": "Chardonnay",
-        "region": "Loiredalen",
-        "country": "Frankrike",
-        "price": 115,
-        "code": "sb_22175826",
-        "description": null
-      },
-      {
-        "score": 0.9330999999999999,
-        "wineType": "Hvitvin",
-        "name": "La Gascogne par Alain Brumont Sauvignon Blanc Gros Manseng 2025",
-        "producer": null,
-        "grape": "Gros manseng",
-        "region": "Frankrike sydväst",
-        "country": "Frankrike",
-        "price": 115,
-        "code": "sb_47905",
-        "description": null
-      },
-      {
-        "score": 0.9330999999999999,
-        "wineType": "Hvitvin",
-        "name": "L Chardonnay Organic 2025",
-        "producer": null,
-        "grape": "Chardonnay",
+        "grape": "Grenache",
         "region": "Languedoc-Roussillon",
         "country": "Frankrike",
-        "price": 115,
-        "code": "sb_49444901",
+        "price": 119,
+        "code": "sb_30183959",
+        "description": null
+      },
+      {
+        "score": 0.9214411925320286,
+        "wineType": "Hvitvin",
+        "name": "Poggiotondo Vermentino Delle Conchiglie 2025",
+        "producer": null,
+        "grape": "Vermentino",
+        "region": "Toscana",
+        "country": "Italien",
+        "price": 129,
+        "code": "sb_52823167",
+        "description": null
+      },
+      {
+        "score": 0.9213620425194584,
+        "wineType": "Hvitvin",
+        "name": "Vermentino di Sardegna Arenu 2025",
+        "producer": null,
+        "grape": "Vermentino",
+        "region": "Sardinien",
+        "country": "Italien",
+        "price": 150,
+        "code": "sb_46449960",
+        "description": null
+      },
+      {
+        "score": 0.92125571919139,
+        "wineType": "Hvitvin",
+        "name": "Luminoso Vermentino Podere San Cristoforo 2025",
+        "producer": null,
+        "grape": "Vermentino",
+        "region": "Toscana",
+        "country": "Italien",
+        "price": 179,
+        "code": "sb_65160189",
+        "description": null
+      },
+      {
+        "score": 0.9184775621974074,
+        "wineType": "Hvitvin",
+        "name": "Maison Petit Perle Blanc 2025",
+        "producer": null,
+        "grape": "Grenache blanc",
+        "region": "Languedoc-Roussillon",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_52493196",
+        "description": null
+      },
+      {
+        "score": 0.9151236957889602,
+        "wineType": "Hvitvin",
+        "name": "Tenuta Guado al Tasso Vermentino Bolgheri 2024",
+        "producer": null,
+        "grape": "Vermentino",
+        "region": "Toscana",
+        "country": "Italien",
+        "price": 239,
+        "code": "sb_24578305",
+        "description": null
+      },
+      {
+        "score": 0.9139574078294941,
+        "wineType": "Hvitvin",
+        "name": "Les Vignes de Bila-Haut Blanc M. Chapoutier 2024",
+        "producer": null,
+        "grape": "Grenache blanc",
+        "region": "Languedoc-Roussillon",
+        "country": "Frankrike",
+        "price": 149,
+        "code": "sb_20338635",
         "description": null
       }
     ]
