@@ -30,7 +30,7 @@ Elvina har hittat viner i Systembolagets sortiment som passar mycket bra till kr
 
 ## Så varierar kräftskivan och vad det betyder för vinet
 
-En torr Riesling från Tyskland eller Alsace är kräftskivans klassiker. Syran klarar saltet och den citrusfriska frukten lyfter dillen. Chablis och andra stramma, ofatade Chardonnay är ett annat säkert val, liksom torr champagne, cava eller crémant om du vill ha bubbel.
+En torr Riesling från Tyskland eller Alsace är kräftskivans klassiker. Syran klarar saltet och den citrusfriska frukten lyfter dillen. Chablis och andra stramma, ofatade Chardonnay är ett annat säkert val, liksom torr champagne, cava eller crémant om du vill ha bubbel. Ett mindre självklart men mycket bra val är Albariño från Galicien, ett salt, citrusfriskt vin som är gjort för skaldjur.
 
 Västerbottenpajen gör måltiden betydligt fetare och mer smakrik. Står pajen i centrum tål den ett vitt vin med lite mer fyllighet och mognad, till exempel en Riesling med några års lagring eller en Chardonnay med försiktig fatkaraktär.
 
