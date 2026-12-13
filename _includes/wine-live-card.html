@@ -1,4 +1,4 @@
-{%- comment -%} One wine card in the "Från Elvina" list. Params: rec, position, sponsored (paid placement, labelled). {%- endcomment -%}
+{%- comment -%} One wine card in the "Från Elvina" list. Params: rec, position, sponsored (paid placement, labelled), source (optional: the dish guide the wine comes from, shown on hub pages). {%- endcomment -%}
 {% assign rec = include.rec %}{% assign w = rec.wine %}
 <li class="wine-live-card{% if include.sponsored %} wine-live-card--sponsored{% endif %}" data-wine-code="{{ w.code | escape }}" data-wine-name="{{ w.name | escape }}" data-wine-type="{{ rec.wineType | escape }}" data-position="{{ include.position }}"{% if include.sponsored %} data-sponsored="true" data-placement-id="{{ rec.placementId | escape }}"{% endif %}>
 
@@ -36,6 +36,9 @@
     {% endif %}
     {% if rec.motivation %}
     <em class="wine-live-motivation">{{ rec.motivation | wine_description }}</em>
+    {% endif %}
+    {% if include.source %}
+    <a class="wine-live-source" href="{{ include.source.url | relative_url }}">Från guiden: {{ include.source.title }} →</a>
     {% endif %}
     {% if include.sponsored %}
     <span class="wine-sponsored-note">Elvinas partner. Visas bara när vinet passar mycket bra till rätten.</span>

@@ -3,7 +3,7 @@ layout: post
 title: "Vin till ugnsbakad lax"
 description: "Ugnsbakad lax är fet, mild och saftig. Ett vitt vin med frisk syra och lite fyllighet passar bäst, och en lätt Pinot Noir fungerar om du vill ha rött."
 lead: "Ugnsbakad lax är fet, mild och saftig. Ett vitt vin med frisk syra och lite fyllighet passar bäst, och en lätt Pinot Noir fungerar om du vill ha rött."
-date: 2026-12-17
+date: 2026-12-16
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-ugnsbakad-lax/
 dish: "ugnsbakad lax med citron, dill och kokt potatis"

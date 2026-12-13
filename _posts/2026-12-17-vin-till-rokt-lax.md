@@ -3,7 +3,7 @@ layout: post
 title: "Vin till rökt lax"
 description: "Kallrökt lax är salt, fet och rökig. Torra bubbel eller ett friskt vitt vin med hög syra och lite fruktsötma är det som fungerar – undvik tanniner och fat."
 lead: "Kallrökt lax är salt, fet och rökig. Torra bubbel eller ett friskt vitt vin med hög syra och lite fruktsötma är det som fungerar – undvik tanniner och fat."
-date: 2026-12-19
+date: 2026-12-17
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-rokt-lax/
 dish: "kallrökt lax med citron, pepparrotskräm och rostat bröd"

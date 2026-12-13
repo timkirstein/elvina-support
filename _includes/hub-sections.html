@@ -1,0 +1,63 @@
+{%- comment -%}
+  Sections of a hub page (layout: hub). Front matter:
+
+    sections:
+      - title: "Lammstek"              # h2
+        intro: "Kort text …"           # optional, one paragraph
+        text: "Längre text …"          # optional, markdown
+        posts:                         # dish guides, by URL
+          - /blogg/vin-till-lammstek/
+
+  A section shows its guides as cards and up to three wines taken from them:
+  the same wines those guides show (wine_fetcher.rb fills them in when the
+  posts render, which happens before pages). With one guide the section shows
+  its top three wines, with two the top two of each, otherwise the top wine
+  of each; a wine is shown only once per section. A guide that is not
+  published yet (future date) is left out, so a hub can be filled in ahead of
+  time; a section with nothing to show is left out too.
+{%- endcomment -%}
+{%- for section in page.sections -%}
+{%- assign sec_posts = "" | split: "" -%}
+{%- for url in section.posts -%}
+  {%- assign found = site.posts | where: "url", url | first -%}
+  {%- if found -%}{%- assign sec_posts = sec_posts | push: found -%}{%- endif -%}
+{%- endfor -%}
+{%- if sec_posts.size == 0 and section.text == nil -%}{%- continue -%}{%- endif -%}
+{%- if sec_posts.size == 1 -%}{%- assign per_post = 3 -%}{%- elsif sec_posts.size == 2 -%}{%- assign per_post = 2 -%}{%- else -%}{%- assign per_post = 1 -%}{%- endif -%}
+{%- capture sec_wines -%}
+  {%- assign shown = 0 -%}
+  {%- assign seen = "|" -%}
+  {%- for p in sec_posts -%}
+    {%- for rec in p.wine_recommendations limit: per_post -%}
+      {%- assign key = rec.wine.name | append: "|" | prepend: "|" -%}
+      {%- if shown < 3 -%}{%- unless seen contains key -%}
+        {%- assign seen = seen | append: key -%}
+        {%- assign shown = shown | plus: 1 -%}
+        {% include wine-live-card.html rec=rec position=shown sponsored=false source=p %}
+      {%- endunless -%}{%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endcapture -%}
+<section class="hub-section">
+<h2>{{ section.title }}</h2>
+{% if section.intro %}<p class="hub-section-intro">{{ section.intro }}</p>{% endif %}
+{% if section.text %}{{ section.text | markdownify }}{% endif %}
+{%- assign sec_wines_trim = sec_wines | strip -%}
+{%- if sec_wines_trim != "" %}
+<ul class="wine-live-list hub-wines">
+{{ sec_wines }}
+</ul>
+{%- endif %}
+{%- if sec_posts.size > 0 %}
+<div class="pillar-grid hub-guides">
+{%- for p in sec_posts %}
+<a class="pillar-card" href="{{ p.url | relative_url }}">
+<span class="pillar-card-name">{{ p.title }}</span>
+<span class="pillar-card-wine">{{ p.description | truncate: 150 }}</span>
+<span class="pillar-card-more">Läs guiden →</span>
+</a>
+{%- endfor %}
+</div>
+{%- endif %}
+</section>
+{%- endfor -%}

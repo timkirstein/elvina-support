@@ -16,6 +16,19 @@ layout: default
 
     <p><a href="/blogg/">← Alla kategorier</a></p>
 
+    {%- comment -%} Hub pages that list this category in their front matter (categories: [...]). {%- endcomment -%}
+    {%- assign cat_hubs = "" | split: "" -%}
+    {%- assign hub_pages = site.pages | where: "layout", "hub" -%}
+    {%- for hub in hub_pages -%}{%- if hub.categories contains page.category -%}{%- assign cat_hubs = cat_hubs | push: hub -%}{%- endif -%}{%- endfor -%}
+    {%- if cat_hubs.size > 0 %}
+    <div class="category-hubs">
+      <span class="eyebrow">Guider</span>
+      {%- for hub in cat_hubs %}
+      <a href="{{ hub.url | relative_url }}">{{ hub.title }}</a>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+
     {% if page.posts.size > 0 %}
     {% include blog-search.html %}
     <div class="post-grid">
