@@ -7,7 +7,7 @@ layout: default
     <div class="blog-index-header">
       {% if page.category == "Guide" %}
       <h1>Guider</h1>
-      <p>Elvinas guider till vinval, utöver de vanliga matmatchningarna.</p>
+      <p>Elvinas guider till vinval: hela måltider och råvaror rätt för rätt, och praktiska tips.</p>
       {% else %}
       <h1>Vin till {{ page.category | downcase }}</h1>
       <p>Elvinas vinmatchningar i kategorin {{ page.category | downcase }}.</p>
@@ -29,9 +29,26 @@ layout: default
     </div>
     {%- endif %}
 
-    {% if page.posts.size > 0 %}
+    {%- comment -%}
+      The Guide category also lists the food guides: pillar pages (julemat, nyttår)
+      and hub pages. They are pages, not posts, so site.categories leaves them out.
+      hub_gate.rb keeps a hub out of site.pages until three of its guides are published.
+    {%- endcomment -%}
+    {%- assign guide_pages = "" | split: "" -%}
+    {%- if page.category == "Guide" -%}
+      {%- assign guide_pages = site.pages | where_exp: "p", "p.layout == 'hub' or p.layout == 'pillar'" | where: "category", "Guide" | sort: "title" -%}
+    {%- endif %}
+
+    {% if page.posts.size > 0 or guide_pages.size > 0 %}
     {% include blog-search.html %}
     <div class="post-grid">
+      {%- for g in guide_pages %}
+      <a class="post-grid-card" href="{{ g.url | relative_url }}" data-search="{{ g.title }} {{ g.description }} Guide">
+        <span class="cat-tag">Guide</span>
+        <h2>{{ g.title | split: " – " | first | split: ": " | first }}</h2>
+        {% if g.description %}<p class="post-desc">{{ g.description }}</p>{% endif %}
+      </a>
+      {%- endfor %}
       {% for post in page.posts %}
       {% assign day       = post.date | date: "%-d" %}
       {% assign month_idx = post.date | date: "%-m" | minus: 1 %}
