@@ -1,0 +1,32 @@
+name: Dish check (blogSearchWines dry run)
+
+# Runs the matching engine for the dishes in tools/dish-check/dishes.yml and
+# commits the answers to tools/dish-check/results.json on the same branch.
+# Work branches only: never main, never deploys.
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['tools/dish-check/dishes.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+      - name: Run dishes
+        run: ruby tools/dish-check/run.rb se
+        env:
+          BLOG_KEY: ${{ secrets.ELVINA_API_KEY }}
+      - name: Commit results
+        run: |
+          git config user.name "dish-check"
+          git config user.email "dish-check@users.noreply.github.com"
+          git add tools/dish-check/results.json
+          git commit -m "dish-check: results" || exit 0
+          git push

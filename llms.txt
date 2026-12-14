@@ -1,3 +1,6 @@
+---
+layout: null
+---
 # Elvina
 
 > Elvina är en vinapp som ger konkreta vinrekommendationer till mat, utifrån användarens egen vinkällare eller det faktiska sortimentet i den Systembolagsbutik användaren väljer.
@@ -34,6 +37,17 @@ Grundfunktionerna är gratis. Premium-abonnemang: 69 SEK/månad eller 599 SEK/å
 - Blogg (vin till mat): https://elvina.se/blogg/
 - Vin till julmat, komplett guide till julskinka, köttbullar, sill och resten av julbordet: https://elvina.se/blogg/vin-till-julmat/
 - Vin till nyårsmiddagen, komplett guide till ostron, toast Skagen, hummer, oxfilé och nyårsbubbel: https://elvina.se/blogg/vin-till-nyar/
+- Vin till lax, guide efter tillagning (ugnsbakad, grillad, gravad, rökt, med hollandaise): https://elvina.se/blogg/vin-till-lax/
+- Vin till kyckling, guide efter tillagning (ugn, grill, gryta, spett, curry): https://elvina.se/blogg/vin-till-kyckling/
+- Vin till fisk, guide efter fisk och tillagning (torsk, lax, röding, fisksoppa, fiskgryta): https://elvina.se/blogg/vin-till-fisk/
+- Vin till lamm, guide efter tillagning (lammstek, lammkarré, lammlägg, lammkotletter): https://elvina.se/blogg/vin-till-lamm/
+- Vin till chark och charkbricka, guide efter sort (salami, lufttorkad skinka, paté): https://elvina.se/blogg/vin-till-chark/
+{%- assign asia_hub = site.pages | where: "url", "/blogg/vin-till-asiatisk-mat/" | first -%}
+{%- if asia_hub %}
+- Vin till asiatisk mat, guide efter kök (sushi, thai, kinesiskt, indiskt): https://elvina.se/blogg/vin-till-asiatisk-mat/
+{%- endif %}
+- Vin till ost, guide efter osttyp (vitmögel, hårdost, blåmögel, getost, ostbricka): https://elvina.se/blogg/vin-till-ost/
+- Vin till matlagning, vilket vin du ska ha i rödvinssås, risotto och grytor: https://elvina.se/blogg/vin-till-matlagning/
 - Integritet: https://elvina.se/privacy.html
 - Villkor: https://elvina.se/terms.html
 - Kontakt: hej@elvina.se

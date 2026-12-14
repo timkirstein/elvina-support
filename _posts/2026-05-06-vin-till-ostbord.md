@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Vin till ostbricka"
-description: "Ostbrickan är kvällens höjdpunkt, men kombinationen ost och vin är mer krävande än många tror – nyckeln är att matcha ostens intensitet och fetthalt med vinets syra och struktur."
+title: "Vin till ostbricka – vin till ost och kex"
+description: "Vin till ost: ostbrickan är kvällens höjdpunkt, men kombinationen ost och vin är mer krävande än många tror – nyckeln är att matcha ostens intensitet och fetthalt med vinets syra och struktur."
 lead: "Ostbrickan är kvällens höjdpunkt, men kombinationen ost och vin är mer krävande än många tror – nyckeln är att matcha ostens intensitet och fetthalt med vinets syra och struktur."
 date: 2026-05-06
 category: Dessert och ost
@@ -17,7 +17,7 @@ pillar: julmat
 
 En ostbricka med ett urval mogna ostar är en av bordets stora glädjeämnen – men kombinationen ost och vin är faktiskt mer krävande än de flesta tror. Den folkliga tron att rött vin och ost alltid passar stämmer långt ifrån alltid: tanninerna i många röda viner krockar med ostens fett och gör vinet bittert och metalliskt. Friskhet och syra är nyckelorden för framgång.
 
-## Vad du ska leta efter i vinet
+## Vad du ska leta efter i vin till ost
 
 Ostens fetthalt är det viktigaste elementet att navigera kring. Fett dämpar tanniner och får tanninrika röda viner att smaka bittrare och torrare än de är. Syra i vinet skär genom fetthalten och håller smaken levande. Ostens intensitet bör speglas av motsvarande intensitet i vinet.
 
@@ -33,7 +33,7 @@ Elvina har hittat viner i Systembolagets sortiment som passar mycket bra till os
 
 {% include wine-list-live.html %}
 
-## Så varierar ostbrickan och vad det betyder för vinet
+## Ost och kex: så varierar ostbrickan och vad det betyder för vinet
 
 Milda, krämiga ostar som brie och camembert är de mest förlåtande för vinvalet och tål ett brett spektrum av stilar. Ett friskt vitt vin med god syra är ofta det bästa valet, men ett lätt rött vin med låg tannin kan också fungera bra.
 

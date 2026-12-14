@@ -240,3 +240,74 @@
     margin: 0;
   }
 }
+
+/* Hub page (layout: hub): one section per way of cooking, wines from the dish guides. */
+.hub-section {
+  margin: 0 0 40px;
+
+  h2 { margin-top: 36px; }
+
+  .hub-section-intro {
+    font-size: 15.5px;
+    color: var(--ink-2);
+    margin-bottom: 14px;
+  }
+
+  // The article body indents lists; the wine card list has none.
+  .wine-live-list {
+    padding-left: 0;
+    margin: 0 0 16px;
+  }
+}
+
+.wine-live-source {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--green-deep);
+}
+
+.hub-cta {
+  margin: 48px 0 0;
+  padding: 24px 26px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+
+  h3 { margin: 0 0 8px; font-size: 22px; }
+  p { margin: 0 0 16px; color: var(--ink-2); }
+
+  .ctas { display: flex; gap: 10px; flex-wrap: wrap; }
+
+  .cta-store {
+    display: inline-flex;
+    align-items: center;
+    background: var(--green-darker);
+    color: var(--white) !important;
+    border-radius: 999px;
+    padding: 11px 18px;
+    font-weight: 600;
+    font-size: 14.5px;
+    text-decoration: none !important;
+  }
+}
+
+/* Category page: hub guides for the category */
+.category-hubs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  align-items: baseline;
+  margin: 0 0 24px;
+
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--green);
+  }
+
+  a { font-weight: 700; color: var(--green-deep); }
+}

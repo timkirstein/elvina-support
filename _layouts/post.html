@@ -41,6 +41,20 @@ layout: default
     </aside>
     {% endif %}
 
+    {%- comment -%} Hub pages (layout: hub) that list this guide link back here, automatically. {%- endcomment -%}
+    {%- assign hub_pages = site.pages | where: "layout", "hub" -%}
+    {%- for hub in hub_pages -%}
+    {%- assign in_hub = false -%}
+    {%- for s in hub.sections -%}{%- if s.posts contains page.url -%}{%- assign in_hub = true -%}{%- endif -%}{%- endfor -%}
+    {%- if in_hub %}
+    <aside class="pillar-link">
+      <span class="eyebrow">Del av guiden</span>
+      <a href="{{ hub.url | relative_url }}">{{ hub.title }}</a>
+      {% if hub.link_text %}<span> {{ hub.link_text }}</span>{% endif %}
+    </aside>
+    {%- endif -%}
+    {%- endfor %}
+
     {% include conversion-card.html %}
 
     <div class="back-link">

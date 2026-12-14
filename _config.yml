@@ -36,6 +36,8 @@ months:
 
 exclude:
   - README.md
+  # dish-check: engine dry run for new dishes, not part of the site
+  - tools
   - .DS_Store
   - Gemfile
   - Gemfile.lock

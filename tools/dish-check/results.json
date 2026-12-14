@@ -1,0 +1,332 @@
+[
+  {
+    "dish": "pekinganka med pannkakor, gurka och salladslök",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Château Juvenal Les Garrigues 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 105,
+        "code": "sb_24563011",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Réserve de Bonpas Côtes-du-Rhône 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 109,
+        "code": "sb_670404",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Paul Jaboulet Parallèle 45 Rouge 2025",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_14663",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Gabriel Meffre Côtes-du-Rhône Terra 2025",
+        "producer": null,
+        "grape": "Cinsault",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 119,
+        "code": "sb_785439",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Mas Louise 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 125,
+        "code": "sb_540658",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Xavier Vignon Côtes-du-Rhône Grenache Vieilles Vignes Organic 2023",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 127,
+        "code": "sb_714108",
+        "description": null
+      },
+      {
+        "score": 0.9281999999999999,
+        "wineType": "Rødvin",
+        "name": "Côtes du Rhône Saint-Esprit 2024",
+        "producer": null,
+        "grape": "Grenache",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 129,
+        "code": "sb_541765",
+        "description": null
+      },
+      {
+        "score": 0.9138,
+        "wineType": "Rødvin",
+        "name": "Garzón Reserva Tannat 2024",
+        "producer": null,
+        "grape": "Tannat",
+        "region": null,
+        "country": "Uruguay",
+        "price": 159,
+        "code": "sb_13002961",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "krispig anka med hoisinsås, gurka och ris",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.8550711925910894,
+        "wineType": "Rødvin",
+        "name": "Crozes-Hermitage Domaine Combier 2022",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 329,
+        "code": "sb_15122426",
+        "description": null
+      },
+      {
+        "score": 0.8516974943315297,
+        "wineType": "Rødvin",
+        "name": "Tommasi Graticcio Appassionato 2023",
+        "producer": null,
+        "grape": "Corvina veronese",
+        "region": null,
+        "country": "Italien",
+        "price": 119,
+        "code": "sb_584124",
+        "description": null
+      },
+      {
+        "score": 0.8502446169307076,
+        "wineType": "Rødvin",
+        "name": "L'Appel des Sereines Syrah François Villard 2022",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 189,
+        "code": "sb_24398008",
+        "description": null
+      },
+      {
+        "score": 0.8420241812391307,
+        "wineType": "Rødvin",
+        "name": "Barone Montalto Passivento 2024",
+        "producer": null,
+        "grape": "Nero d'avola",
+        "region": "Sicilien",
+        "country": "Italien",
+        "price": 109,
+        "code": "sb_793798",
+        "description": null
+      },
+      {
+        "score": 0.8415978201418469,
+        "wineType": "Rødvin",
+        "name": "Crozes-Hermitage Terrasse Des Chassis 2024",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 199,
+        "code": "sb_58720548",
+        "description": null
+      },
+      {
+        "score": 0.8415978201418469,
+        "wineType": "Rødvin",
+        "name": "Dauvergne et Ranvier Hermitage Sélection 2024",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 399,
+        "code": "sb_63430270",
+        "description": null
+      },
+      {
+        "score": 0.8396370190374056,
+        "wineType": "Rødvin",
+        "name": "Crozes-Hermitage Yann Chave 2024",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 259,
+        "code": "sb_24471824",
+        "description": null
+      },
+      {
+        "score": 0.8381240766483532,
+        "wineType": "Rødvin",
+        "name": "Moulin-à-Vent Champ de Cour 2024",
+        "producer": null,
+        "grape": "Gamay",
+        "region": "Bourgogne",
+        "country": "Frankrike",
+        "price": 249,
+        "code": "sb_24494096",
+        "description": null
+      }
+    ]
+  },
+  {
+    "dish": "kinesisk krispig anka med plommonsås och pannkakor",
+    "http": "200",
+    "success": true,
+    "status": null,
+    "questions": null,
+    "introText": "",
+    "meta": {
+      "homeCountry": "Frankrike"
+    },
+    "sponsored": null,
+    "recommendations": [
+      {
+        "score": 0.8550711925910894,
+        "wineType": "Rødvin",
+        "name": "Crozes-Hermitage Domaine Combier 2022",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 329,
+        "code": "sb_15122426",
+        "description": null
+      },
+      {
+        "score": 0.8528786666276925,
+        "wineType": "Rødvin",
+        "name": "Barefoot Merlot",
+        "producer": null,
+        "grape": "Merlot",
+        "region": "Kalifornien",
+        "country": "USA",
+        "price": 115,
+        "code": "sb_660818",
+        "description": null
+      },
+      {
+        "score": 0.8516974943315297,
+        "wineType": "Rødvin",
+        "name": "Tommasi Graticcio Appassionato 2023",
+        "producer": null,
+        "grape": "Corvina veronese",
+        "region": null,
+        "country": "Italien",
+        "price": 119,
+        "code": "sb_584124",
+        "description": null
+      },
+      {
+        "score": 0.8502446169307076,
+        "wineType": "Rødvin",
+        "name": "L'Appel des Sereines Syrah François Villard 2022",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 189,
+        "code": "sb_24398008",
+        "description": null
+      },
+      {
+        "score": 0.841188938826761,
+        "wineType": "Rødvin",
+        "name": "Barone Montalto Passivento 2024",
+        "producer": null,
+        "grape": "Nero d'avola",
+        "region": "Sicilien",
+        "country": "Italien",
+        "price": 109,
+        "code": "sb_793798",
+        "description": null
+      },
+      {
+        "score": 0.8337749130416487,
+        "wineType": "Rødvin",
+        "name": "Crozes-Hermitage Terrasse Des Chassis 2024",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 199,
+        "code": "sb_58720548",
+        "description": null
+      },
+      {
+        "score": 0.8337749130416487,
+        "wineType": "Rødvin",
+        "name": "Dauvergne et Ranvier Hermitage Sélection 2024",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Rhonedalen",
+        "country": "Frankrike",
+        "price": 399,
+        "code": "sb_63430270",
+        "description": null
+      },
+      {
+        "score": 0.8327185282317107,
+        "wineType": "Rødvin",
+        "name": "Boom Boom! Syrah 2023",
+        "producer": null,
+        "grape": "Syrah",
+        "region": "Washington State",
+        "country": "USA",
+        "price": 159,
+        "code": "sb_671577",
+        "description": null
+      }
+    ]
+  }
+]
