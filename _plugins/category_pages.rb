@@ -6,7 +6,7 @@ module Savino
 
       if category == 'Guide'
         title       = 'Guider'
-        description = 'Elvinas guider till vinval – praktiska tips utöver de vanliga matmatchningarna.'
+        description = 'Elvinas guider till vinval: hela måltider och råvaror rätt för rätt, och praktiska tips.'
       else
         title       = "Vin till #{category.downcase}"
         description = "Elvinas vinmatchningar i kategorin #{category.downcase} – hitta rätt vin till maten."

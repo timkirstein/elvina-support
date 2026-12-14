@@ -28,25 +28,15 @@ layout: default
 
     {% if site.categories.size > 0 %}
     <nav class="meta-row" aria-label="Kategorier" style="margin-bottom:32px; flex-wrap:wrap;">
+      {%- assign guide_page_count = site.pages | where_exp: "p", "p.layout == 'hub' or p.layout == 'pillar'" | where: "category", "Guide" | size -%}
       {% for cat in site.categories %}
-      <a class="cat" href="/blogg/kategori/{{ cat[0] | slugify }}/">{{ cat[0] }} ({{ cat[1].size }})</a>
+      {%- assign cat_count = cat[1].size -%}
+      {%- if cat[0] == "Guide" -%}{%- assign cat_count = cat_count | plus: guide_page_count -%}{%- endif %}
+      <a class="cat" href="/blogg/kategori/{{ cat[0] | slugify }}/">{{ cat[0] }} ({{ cat_count }})</a>
       {% endfor %}
     </nav>
     {% endif %}
 
-    {%- comment -%}
-      Hub pages (layout: hub) that are live; hub_gate.rb keeps a hub out of
-      site.pages until three of its guides are published.
-    {%- endcomment -%}
-    {%- assign index_hubs = site.pages | where: "layout", "hub" | sort: "title" -%}
-    {%- if index_hubs.size > 0 %}
-    <nav class="category-hubs blog-index-hubs" aria-label="Guider">
-      <span class="eyebrow">Guider</span>
-      {%- for hub in index_hubs %}
-      <a href="{{ hub.url | relative_url }}">{{ hub.title | split: " – " | first }}</a>
-      {%- endfor %}
-    </nav>
-    {%- endif %}
 
     {% if site.posts.size > 0 %}
     {% include blog-search.html %}
