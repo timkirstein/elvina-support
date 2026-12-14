@@ -12,7 +12,7 @@ hero:
   alt: "ostbricka med lagrade hårdostar"
   caption: "Lagrad hårdost – ju äldre osten är, desto mer klarar den"
 ---
-**Kort svar:** fyllighet, frisk syra och nötig karaktär är vad du bör leta efter i vin till lagrad hårdost. En vit Chardonnay från Bourgogne eller Jura är det säkraste valet, och till parmesan och lagrad pecorino passar också ett italienskt rött vin.
+**Kort svar:** fyllighet, frisk syra och nötig karaktär är vad du bör leta efter i vin till lagrad hårdost. En fyllig Chardonnay från Bourgogne eller Jura är det säkraste valet, och en torr Riesling med hög syra är ett bra alternativ.
 
 När en ost lagras förlorar den vatten och smaken blir mer koncentrerad. Lagrad Västerbotten, Präst, comté, parmesan och lagrad gouda blir nötiga, salta och fulla av små, krispiga kristaller. Det gör dem lättare att kombinera med vin än de mjuka ostarna: de har mindre fett som lägger sig i munnen och mer smak som vinet kan spela mot.
 
