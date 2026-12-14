@@ -3,10 +3,14 @@ layout: post
 title: "Vin till pekinganka"
 description: "Pekinganka med pannkakor, gurka, salladslök och hoisinsås är fet, krispig och sötsalt. Välj ett fruktigt rött vin med frisk syra och mjuka tanniner, som Côtes du Rhône eller Pinot Noir."
 lead: "Pekinganka med pannkakor, gurka, salladslök och hoisinsås är fet, krispig och sötsalt. Välj ett fruktigt rött vin med frisk syra och mjuka tanniner, som Côtes du Rhône eller Pinot Noir."
-date: 2027-01-07
+date: 2026-12-17
 category: Kött
 permalink: /blogg/vin-till-pekinganka/
 dish: "pekinganka med pannkakor, gurka, salladslök och hoisinsås"
+hero:
+  src: /assets/img/peking_duck.jpg
+  alt: "pekinganka med gurka, salladslök och pannkakor"
+  caption: "Pekinganka – krispig anka och söt hoisin"
 ---
 **Kort svar:** saftig frukt, frisk syra och mjuka tanniner är det du ska leta efter i vin till pekinganka. Côtes du Rhône och Pinot Noir är säkra val.
 

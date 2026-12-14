@@ -3,10 +3,14 @@ layout: post
 title: "Vin till paté"
 description: "Lantpaté med cornichons, dijonsenap och surdegsbröd är fet, kryddig och mustig. Välj ett vitt vin med frisk syra och lite fyllighet, som Chenin Blanc, eller en Beaujolais."
 lead: "Lantpaté med cornichons, dijonsenap och surdegsbröd är fet, kryddig och mustig. Välj ett vitt vin med frisk syra och lite fyllighet, som Chenin Blanc, eller en Beaujolais."
-date: 2027-01-04
+date: 2026-12-14
 category: Förrätt
 permalink: /blogg/vin-till-pate/
 dish: "lantpaté med cornichons, dijonsenap och surdegsbröd"
+hero:
+  src: /assets/img/pate.jpg
+  alt: "paté i glasburk med rostat bröd och pickles"
+  caption: "Paté – fyllig och mjuk med söta tillbehör"
 ---
 **Kort svar:** frisk syra, medelfyllig kropp och saftig frukt är det du ska leta efter i vin till paté. Chenin Blanc från Vouvray, Chardonnay och Beaujolais är säkra val.
 

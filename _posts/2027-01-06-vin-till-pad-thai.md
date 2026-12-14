@@ -7,6 +7,10 @@ date: 2027-01-06
 category: Vardagsmat
 permalink: /blogg/vin-till-pad-thai/
 dish: "pad thai med räkor, jordnötter och lime"
+hero:
+  src: /assets/img/pad_thai.jpg
+  alt: "pad thai med räkor, jordnötter och lime"
+  caption: "Pad thai – sött, surt, salt och starkt i en wok"
 ---
 **Kort svar:** hög syra, aromatisk frukt och gärna lite restsötma är det du ska leta efter i vin till pad thai. Riesling är det säkraste valet.
 

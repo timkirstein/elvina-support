@@ -7,6 +7,10 @@ date: 2027-01-02
 category: Förrätt
 permalink: /blogg/vin-till-salami/
 dish: "italiensk salami med oliver och grissini"
+hero:
+  src: /assets/img/spekepolse.jpg
+  alt: "skivad salami och bröd"
+  caption: "Salami – salt, fett och kryddor i varje skiva"
 ---
 **Kort svar:** frisk syra, saftig röd frukt och låga tanniner är det du ska leta efter i vin till salami. Barbera och Chianti är säkra val.
 

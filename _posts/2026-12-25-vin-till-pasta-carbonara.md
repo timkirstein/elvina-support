@@ -7,6 +7,10 @@ date: 2026-12-25
 category: Pasta
 permalink: /blogg/vin-till-pasta-carbonara/
 dish: "pasta carbonara med guanciale, äggula och pecorino"
+hero:
+  src: /assets/img/pasta_carbonara.jpg
+  alt: "pasta carbonara med äggula på toppen"
+  caption: "Pasta carbonara – ägg, ost, peppar och krispig guanciale"
 ---
 **Kort svar:** frisk syra, medelfyllig kropp och en lätt nötighet är det du ska leta efter i vin till pasta carbonara. Verdicchio, Vermentino och Fiano är säkra val.
 

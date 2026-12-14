@@ -7,6 +7,10 @@ date: 2026-12-23
 category: Förrätt
 permalink: /blogg/vin-till-hummersoppa/
 dish: "hummersoppa med grädde och konjak"
+hero:
+  src: /assets/img/hummersoppa.jpg
+  alt: "hummersoppa med hummer i en djup tallrik"
+  caption: "Hummersoppa – krämig och söt skaldjurssoppa"
 ---
 **Kort svar:** fyllighet, frisk syra och mogen frukt är det du ska leta efter i vin till hummersoppa. Pinot Gris och Riesling från Alsace är utmärkta val.
 

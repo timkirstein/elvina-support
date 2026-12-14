@@ -7,6 +7,10 @@ date: 2026-12-29
 category: Vardagsmat
 permalink: /blogg/vin-till-gulaschsoppa/
 dish: "gulaschsoppa med nötkött, paprika och potatis"
+hero:
+  src: /assets/img/gulaschsoppa.jpg
+  alt: "gulaschsoppa i en röd kastrull"
+  caption: "Gulaschsoppa – paprika, nötkött och värme"
 ---
 **Kort svar:** saftig mörk frukt, mjuka tanniner och lite kryddighet är det du ska leta efter i vin till gulaschsoppa. Côtes du Rhône och ungersk Kékfrankos är goda val.
 

@@ -7,6 +7,10 @@ date: 2026-12-18
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-lax-med-hollandaise/
 dish: "lax med hollandaisesås och kokt potatis"
+hero:
+  src: /assets/img/lax_hollandaise.jpg
+  alt: "pocherad lax med hollandaisesås, färskpotatis och sparris"
+  caption: "Lax med hollandaise – smörig sås och färskpotatis"
 ---
 **Kort svar:** frisk syra, medelfyllig kropp och gärna lite krämighet är det du ska leta efter i vin till lax med hollandaise. Chardonnay och Riesling är säkra val.
 

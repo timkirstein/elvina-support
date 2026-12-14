@@ -7,6 +7,10 @@ date: 2027-01-03
 category: Förrätt
 permalink: /blogg/vin-till-lufttorkad-skinka/
 dish: "lufttorkad skinka med parmesan och grissini"
+hero:
+  src: /assets/img/lufttorkad_skinka.jpg
+  alt: "tunna skivor lufttorkad skinka"
+  caption: "Lufttorkad skinka – salt och sötma i tunna skivor"
 ---
 **Kort svar:** frisk syra, ren frukt och lätt kropp är det du ska leta efter i vin till lufttorkad skinka. Vermentino och Pinot Grigio är säkra val.
 

@@ -7,6 +7,10 @@ date: 2027-01-01
 category: Förrätt
 permalink: /blogg/vin-till-charkbricka/
 dish: "charkbricka med salami, lufttorkad skinka, chorizo, oliver och grissini"
+hero:
+  src: /assets/img/charkbricka.jpg
+  alt: "charkbricka med salami, ost, kex och tomater"
+  caption: "Charkbricka – salt, fett och små tilltugg"
 ---
 **Kort svar:** frisk syra, saftig röd frukt och låga tanniner är det du ska leta efter i vin till chark. Bardolino, Beaujolais och torr Lambrusco är säkra val.
 

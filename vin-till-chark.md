@@ -30,6 +30,10 @@ sections:
     intro: "Fet och mustig, med cornichons och senap. Chenin Blanc från Vouvray eller en kyld Beaujolais."
     posts:
       - /blogg/vin-till-pate/
+  - title: "Julskinka"
+    intro: "Griljerad skinka med senap – salt, sött och lite rökigt. Ett fruktigt vin med frisk syra, som Pinot Noir eller en torr Riesling."
+    posts:
+      - /blogg/vin-till-julskinka/
 faq:
   - q: "Vilket vin passar till en charkbricka?"
     a: "Ett lätt, fruktigt rött vin med frisk syra och låga tanniner är det säkraste valet, som Bardolino, Beaujolais eller en lätt Pinot Noir. Torr Lambrusco med bubblor är ett klassiskt italienskt val, och torr sherry passar spansk chark. Servera gärna det röda vinet lätt kylt."

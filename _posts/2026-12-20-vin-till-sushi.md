@@ -7,6 +7,10 @@ date: 2026-12-20
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-sushi/
 dish: "sushi med lax, tonfisk och räkor, soja, wasabi och inlagd ingefära"
+hero:
+  src: /assets/img/sushi.jpg
+  alt: "sushi och maki på ett fat med sojasås"
+  caption: "Sushi – syrligt ris, rå fisk och salt soja"
 ---
 **Kort svar:** hög syra, ren frukt och inget fat är det du ska leta efter i vin till sushi. Torr Riesling och torra bubbel är de säkraste valen.
 

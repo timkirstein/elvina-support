@@ -7,6 +7,10 @@ date: 2026-12-19
 category: Kött
 permalink: /blogg/vin-till-flaskfile/
 dish: "ugnsbakad fläskfilé med gräddsås och potatis"
+hero:
+  src: /assets/img/flaskfile.jpg
+  alt: "skivad fläskfilé med potatis och gräddsås"
+  caption: "Fläskfilé – mört kött som tar smak av såsen"
 ---
 **Kort svar:** frisk syra, medelfyllig kropp och mjuk frukt är det du ska leta efter i vin till fläskfilé. Chardonnay är det säkraste valet till gräddsås.
 

@@ -7,6 +7,10 @@ date: 2026-12-24
 category: Pasta
 permalink: /blogg/vin-till-pasta-med-salsiccia/
 dish: "pasta med salsiccia, tomat och fänkål"
+hero:
+  src: /assets/img/salsiccia.jpg
+  alt: "rigatoni med salsiccia, tomat och fänkål"
+  caption: "Pasta med salsiccia – kryddig korv, tomat och fänkål"
 ---
 **Kort svar:** frisk syra, saftig röd frukt och medelfyllig kropp är det du ska leta efter i vin till pasta med salsiccia. Barbera är ett perfekt val.
 

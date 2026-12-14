@@ -7,6 +7,10 @@ date: 2026-12-16
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-ugnsbakad-lax/
 dish: "ugnsbakad lax med citron, dill och kokt potatis"
+hero:
+  src: /assets/img/ugnsbakad_lax.jpg
+  alt: "ugnsbakad lax med citron"
+  caption: "Ugnsbakad lax – vardagsklassiker med citron och dill"
 ---
 **Kort svar:** frisk syra, medelfyllig kropp och lite eller inget fat är det du ska leta efter i vin till ugnsbakad lax. Såsen avgör hur fylligt vinet får vara.
 

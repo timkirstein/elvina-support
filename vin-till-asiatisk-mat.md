@@ -33,6 +33,10 @@ faq:
     a: "Chili förstärker alkohol och tanniner, så välj ett vin med lite restsötma, låg alkohol och mycket frukt. En Riesling Kabinett eller feinherb, en Gewürztraminer eller en fruktig rosé fungerar mycket bättre än torra, tanninrika röda viner."
   - q: "Kan man dricka rött vin till asiatisk mat?"
     a: "Ja, till fetare rätter med kött och söta såser, som pekinganka och char siu. Välj ett fruktigt rött vin med mjuka tanniner, som Pinot Noir, Gamay eller Grenache. Till het och syrlig mat är vitt vin nästan alltid bättre."
+hero:
+  src: /assets/img/asiatisk_mat.jpg
+  alt: "asiatiska rätter på ett bord"
+  caption: "Asiatisk mat – sött, surt, salt och starkt"
 ---
 Asiatisk mat är en av de svåraste matkategorierna att välja vin till – och en av de roligaste. Här möts sött, surt, salt, umami och hetta, ofta i samma tugga. Japansk sushi, thailändsk curry, kinesisk anka och indisk butter chicken har helt olika smakprofiler, och därför passar de till olika viner.
 

@@ -7,6 +7,10 @@ date: 2026-12-21
 category: Förrätt
 permalink: /blogg/vin-till-rabiff/
 dish: "råbiff med äggula, kapris, rödlök, rödbetor och pommes frites"
+hero:
+  src: /assets/img/rabiff.jpg
+  alt: "råbiff med äggula och tillbehör"
+  caption: "Råbiff – rått oxkött med äggula och kapris"
 ---
 **Kort svar:** frisk syra, saftig röd frukt och låga tanniner är det du ska leta efter i vin till råbiff. Beaujolais är det klassiska valet.
 

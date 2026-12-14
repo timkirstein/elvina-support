@@ -7,6 +7,10 @@ date: 2026-12-22
 category: Kött
 permalink: /blogg/vin-till-lammstek/
 dish: "lammstek med vitlök och rosmarin, rödvinssås och potatisgratäng"
+hero:
+  src: /assets/img/lammelar.jpg
+  alt: "ugnsstekt lammstek på ett fat"
+  caption: "Lammstek – söndagsstek till helg och högtid"
 ---
 **Kort svar:** mogen mörk frukt, örtighet och mjuka men tydliga tanniner är det du ska leta efter i vin till lammstek. Côtes du Rhône och Chianti är klassiska val.
 

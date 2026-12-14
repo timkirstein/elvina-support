@@ -7,6 +7,10 @@ date: 2026-12-15
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-kraftor/
 dish: "kokta kräftor med dill, västerbottenpaj och knäckebröd"
+hero:
+  src: /assets/img/kraftor.jpg
+  alt: "kokta kräftor med kronill, västerbottenpaj och knäckebröd"
+  caption: "Kräftskiva – dill, kräftor och västerbottenpaj"
 ---
 **Kort svar:** hög syra, ren frukt och inget fat är det du ska leta efter i vin till kräftor. En torr Riesling eller torra bubbel är de säkraste valen.
 

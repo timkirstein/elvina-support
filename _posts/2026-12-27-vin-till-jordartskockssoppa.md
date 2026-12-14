@@ -7,6 +7,10 @@ date: 2026-12-27
 category: Förrätt
 permalink: /blogg/vin-till-jordartskockssoppa/
 dish: "jordärtskockssoppa med rostade hasselnötter"
+hero:
+  src: /assets/img/jordartskockssoppa.jpg
+  alt: "krämig jordärtskockssoppa i en skål"
+  caption: "Jordärtskockssoppa – nötig, krämig vintersoppa"
 ---
 **Kort svar:** fyllighet, mjuk frukt och frisk syra är det du ska leta efter i vin till jordärtskockssoppa. Pinot Gris och Chardonnay är säkra val.
 

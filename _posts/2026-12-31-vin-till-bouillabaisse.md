@@ -7,6 +7,10 @@ date: 2026-12-31
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-bouillabaisse/
 dish: "bouillabaisse med fisk, skaldjur, saffran och rouille"
+hero:
+  src: /assets/img/bouillabaisse.jpg
+  alt: "bouillabaisse med fisk och skaldjur"
+  caption: "Bouillabaisse – Marseilles saffransdoftande fisksoppa"
 ---
 **Kort svar:** frisk syra, örtighet och medelfyllig kropp är det du ska leta efter i vin till bouillabaisse. Vitt vin från Medelhavet eller torr rosé från Provence är klassikerna.
 

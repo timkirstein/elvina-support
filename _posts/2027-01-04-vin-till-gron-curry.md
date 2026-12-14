@@ -3,10 +3,14 @@ layout: post
 title: "Vin till grön curry"
 description: "Thailändsk grön curry med kyckling och kokosmjölk är het, aromatisk och krämig. Välj ett aromatiskt vitt vin med god syra och lite restsötma, som en Riesling Kabinett."
 lead: "Thailändsk grön curry med kyckling och kokosmjölk är het, aromatisk och krämig. Välj ett aromatiskt vitt vin med god syra och lite restsötma, som en Riesling Kabinett."
-date: 2027-01-05
+date: 2027-01-04
 category: Vardagsmat
 permalink: /blogg/vin-till-gron-curry/
 dish: "grön curry med kyckling, kokosmjölk och jasminris"
+hero:
+  src: /assets/img/green_curry.jpg
+  alt: "thailändsk grön curry i en lergryta med lime"
+  caption: "Grön curry – kokos, chili och färska örter"
 ---
 **Kort svar:** lite restsötma, hög syra och tydlig aromatik är det du ska leta efter i vin till grön curry. En Riesling Kabinett är det säkraste valet.
 

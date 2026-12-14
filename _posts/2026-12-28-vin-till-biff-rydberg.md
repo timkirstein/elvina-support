@@ -7,6 +7,10 @@ date: 2026-12-28
 category: Kött
 permalink: /blogg/vin-till-biff-rydberg/
 dish: "biff Rydberg med oxfilé, stekt potatis, lök, äggula och senapsgrädde"
+hero:
+  src: /assets/img/biff_rydberg.jpg
+  alt: "biff Rydberg med oxfilé, stekt potatis, lök och äggula"
+  caption: "Biff Rydberg – svensk husmanskost i finaste form"
 ---
 **Kort svar:** medelfyllig kropp, mogen frukt och mjuka tanniner är det du ska leta efter i vin till biff Rydberg. Rioja Reserva och Côtes du Rhône är säkra val.
 

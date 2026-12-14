@@ -3,10 +3,14 @@ layout: post
 title: "Vin till rökt lax"
 description: "Kallrökt lax är salt, fet och rökig. Torra bubbel eller ett friskt vitt vin med hög syra och lite fruktsötma är det som fungerar – undvik tanniner och fat."
 lead: "Kallrökt lax är salt, fet och rökig. Torra bubbel eller ett friskt vitt vin med hög syra och lite fruktsötma är det som fungerar – undvik tanniner och fat."
-date: 2026-12-17
+date: 2026-12-14
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-rokt-lax/
 dish: "kallrökt lax med citron, pepparrotskräm och rostat bröd"
+hero:
+  src: /assets/img/rokt_lax.jpg
+  alt: "skivad rökt lax på is"
+  caption: "Rökt lax – salt, fet och mild rökighet"
 ---
 **Kort svar:** hög syra, ren frukt och gärna bubbel är det du ska leta efter i vin till rökt lax. Champagne och torr Riesling är klassikerna.
 

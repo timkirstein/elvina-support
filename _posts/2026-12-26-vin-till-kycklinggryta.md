@@ -7,6 +7,10 @@ date: 2026-12-26
 category: Vardagsmat
 permalink: /blogg/vin-till-kycklinggryta/
 dish: "kycklinggryta med grädde, champinjoner och ris"
+hero:
+  src: /assets/img/kyllinggryte.jpg
+  alt: "krämig kycklinggryta med svamp i en skål"
+  caption: "Kycklinggryta – värmande vardagsmat i en gryta"
 ---
 **Kort svar:** frisk syra, medelfyllig kropp och lite krämighet är det du ska leta efter i vin till kycklinggryta. Chardonnay är det säkraste valet.
 

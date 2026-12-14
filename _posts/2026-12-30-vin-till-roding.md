@@ -7,6 +7,10 @@ date: 2026-12-30
 category: Fisk och skaldjur
 permalink: /blogg/vin-till-roding/
 dish: "ugnsbakad röding med citron, smör och dill"
+hero:
+  src: /assets/img/roding.jpg
+  alt: "röding med potatismos och broccoli"
+  caption: "Röding – fjällets fina fisk"
 ---
 **Kort svar:** frisk syra, lätt till medelfyllig kropp och ren frukt är det du ska leta efter i vin till röding. Riesling och Sauvignon Blanc är säkra val.
 

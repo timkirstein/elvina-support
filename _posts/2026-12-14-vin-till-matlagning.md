@@ -6,6 +6,10 @@ lead: "Vin i maten ger syra, djup och arom – men bara om du väljer rätt sort
 date: 2026-12-14
 category: Guide
 permalink: /blogg/vin-till-matlagning/
+hero:
+  src: /assets/img/matlagning.jpg
+  alt: "kock häller rödvin i en skål vid skärbrädan"
+  caption: "Vin i matlagningen – syra och smak till såsen"
 ---
 **Kort svar:** laga mat med ett torrt vin som du skulle kunna tänka dig att dricka, men det behöver inte vara dyrt. Till rödvinssås och grytor passar ett fruktigt, torrt rött vin utan för mycket fat, och till risotto, fisk- och gräddsåser ett torrt, friskt vitt vin. Undvik söta viner och viner med mycket fat och tanniner.
 
