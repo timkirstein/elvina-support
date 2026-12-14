@@ -21,6 +21,12 @@ courses:
       - name: "Gravad lax"
         wine: "Friskt, syrligt vitt vin eller mousserande med ren frukt, till exempel Champagne eller torr Riesling."
         url: /blogg/vin-till-gravad-lax/
+      - name: "Rökt lax"
+        wine: "Champagne eller annat torrt mousserande, torr Riesling eller Chablis med hög syra och ren frukt."
+        url: /blogg/vin-till-rokt-lax/
+      - name: "Paté"
+        wine: "Chenin Blanc från Vouvray, Chardonnay eller en lätt, fruktig Beaujolais med frisk syra."
+        url: /blogg/vin-till-pate/
       - name: "Janssons frestelse"
         wine: "Fylligt vitt vin med god syra, till exempel Chardonnay, gärna med lite ek. Champagne fungerar också."
         url: /blogg/vin-till-janssons-frestelse/
