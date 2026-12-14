@@ -18,12 +18,12 @@ sections:
     posts:
       - /blogg/vin-till-ugnsbakad-lax/
   - title: "Grillad lax"
-    intro: "Grillen ger rökighet och en stekyta som klarar mer kropp. En fylligare Chardonnay, en torr rosé eller en lätt Pinot Noir."
+    intro: "Grillen ger rökighet och en stekyta som klarar mer kropp. En fylligare Chardonnay, ett friskt vitt vin som Sauvignon Blanc eller Riesling, eller en lätt Pinot Noir."
     posts:
       - /blogg/vin-till-grillad-lax/
       - /blogg/vin-till-grillad-lax-med-orter/
   - title: "Gravad lax"
-    intro: "Socker, salt och dill, och ofta en söt senapssås. Torr Riesling eller torra bubbel – halvtorr Riesling om såsen är söt."
+    intro: "Socker, salt och dill, och ofta en söt senapssås. Ett friskt, aromatiskt vitt vin som Albariño eller torr Riesling, eller torra bubbel – halvtorr Riesling om såsen är söt."
     posts:
       - /blogg/vin-till-gravad-lax/
   - title: "Rökt lax"

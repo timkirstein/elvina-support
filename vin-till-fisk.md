@@ -14,7 +14,7 @@ hero:
   caption: "Mager eller fet, kokt eller grillad – fisken och såsen bestämmer vinet"
 sections:
   - title: "Torsk och vit fisk"
-    intro: "Mager och mild fisk vill ha ett stramt, friskt och mineraliskt vitt vin, som Chablis eller torr Riesling."
+    intro: "Mager och mild fisk vill ha ett stramt, friskt och mineraliskt vitt vin, som Albariño, Chablis eller torr Riesling."
     posts:
       - /blogg/vin-till-ugnsbakad-torsk/
       - /blogg/vin-till-ugnsbakad-torsk-med-baconsmulor/
@@ -30,7 +30,7 @@ sections:
     posts:
       - /blogg/vin-till-roding/
   - title: "Fisksoppa"
-    intro: "Tomat, saffran och rouille vill ha ett örtigt vitt vin från Medelhavet eller en torr rosé."
+    intro: "Tomat, saffran och rouille vill ha ett friskt vitt vin med lite fyllighet, som Chardonnay eller Chenin Blanc, eller en torr rosé."
     posts:
       - /blogg/vin-till-fisksoppa/
       - /blogg/vin-till-bouillabaisse/

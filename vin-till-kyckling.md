@@ -14,7 +14,7 @@ hero:
   caption: "Kyckling är en tom duk – det är såsen som målar vinvalet"
 sections:
   - title: "Ugnsbakad kyckling"
-    intro: "Helstekt kyckling med örter och citron passar till en Chardonnay med lite fyllighet eller en lätt Pinot Noir."
+    intro: "Helstekt kyckling med örter och citron passar till ett friskt, mineraliskt vitt vin som Albariño eller Chablis, eller en Chardonnay med lite fyllighet. Vill du ha rött är en lätt Pinot Noir ett bra val."
     posts:
       - /blogg/vin-till-ugnsbakad-kyckling/
   - title: "Grillad kyckling"
@@ -22,12 +22,12 @@ sections:
     posts:
       - /blogg/vin-till-grillad-kyckling/
   - title: "Kycklinggryta"
-    intro: "Grädde och svamp vill ha en fyllig, frisk Chardonnay. Gryta på rött vin, som coq au vin, vill ha samma vin i glaset."
+    intro: "Gryta på rött vin, som coq au vin, vill ha ett lätt, fruktigt rött vin som Beaujolais eller Pinot Noir från Bourgogne, gärna samma vin som i grytan. Gräddgryta med svamp vill hellre ha en fyllig, frisk Chardonnay."
     posts:
       - /blogg/vin-till-kycklinggryta/
       - /blogg/vin-till-coq-au-vin/
   - title: "Kycklingspett"
-    intro: "Spett med yoghurt, citron och örter är friska och lätta. En torr rosé eller ett friskt vitt vin från Medelhavet."
+    intro: "Spett med yoghurt, citron och örter är friska och lätta. Ett friskt, aromatiskt vitt vin som Sauvignon Blanc eller Pinot Gris, eller en torr rosé."
     posts:
       - /blogg/vin-till-kycklingspett/
   - title: "Kryddig kyckling"

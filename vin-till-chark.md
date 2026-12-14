@@ -27,7 +27,7 @@ sections:
       - /blogg/vin-till-lufttorkad-skinka/
       - /blogg/vin-till-melon-och-lufttorkad-skinka/
   - title: "Paté"
-    intro: "Fet och mustig, med cornichons och senap. Chenin Blanc från Vouvray eller en kyld Beaujolais."
+    intro: "Fet och mustig, med cornichons och senap. Chenin Blanc från Vouvray, en vit Bourgogne eller en kyld Beaujolais."
     posts:
       - /blogg/vin-till-pate/
   - title: "Julskinka"
