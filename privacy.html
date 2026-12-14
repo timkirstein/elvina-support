@@ -41,7 +41,7 @@
     <main class="first-section">
       <div class="container">
         <h1>Integritetspolicy</h1>
-        <p class="lead">Senast uppdaterad: 29 oktober 2026</p>
+        <p class="lead">Senast uppdaterad: 14 december 2026</p>
 
         <div class="card" style="max-width: 860px">
           <h3>Om Elvina</h3>
@@ -105,6 +105,18 @@
               <strong>Apple App Store / Google Play:</strong>
               Betalningar hanteras uteslutande via App Store eller Google Play
               – Elvina sparar inga betalningsuppgifter.
+            </li>
+            <li>
+              <strong>Firebase Crashlytics (Google):</strong> Om appen
+              kraschar eller tar ovanligt lång tid att starta skickas en
+              felrapport till Firebase Crashlytics så att vi kan hitta och
+              rätta felet. Rapporten innehåller teknisk information som
+              telefonmodell, operativsystems- och appversion, var i koden felet
+              uppstod och hur lång tid starten tog, samt ett slumpmässigt
+              installations-ID. Den kopplas inte till namn, e-postadress eller
+              användar-ID och används inte för reklam eller spårning.
+              Rapporterna kan behandlas av Google utanför EU/EES (USA) och
+              raderas automatiskt efter 90 dagar.
             </li>
             <li>
               <strong>Systembolaget:</strong> Vinsökningen använder offentligt
@@ -192,7 +204,8 @@
 
           <h3 style="margin-top: 18px">Lagring och säkerhet</h3>
           <p>
-            All data lagras i Google Firebase och Google BigQuery (EU/EES).
+            All data lagras i Google Firebase och Google BigQuery (EU/EES),
+            med undantag för felrapporter från Firebase Crashlytics (se ovan).
             Kommunikationen mellan
             appen och servrarna är krypterad (HTTPS).
           </p>
