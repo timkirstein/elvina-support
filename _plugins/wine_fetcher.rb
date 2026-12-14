@@ -72,7 +72,17 @@ module Savino
   # bottle already appears in another guide (Fritz Haag Auslese on äppelkaka,
   # 28 Nov 2026).
   PERFECT_MATCH_MIN_SCORE = 0.895
+  # Variety never lowers a badge (Dec 2026): each pick comes only from the
+  # candidates whose badge ("Perfekt match", "Mycket bra match", …) equals
+  # that of the best remaining candidate, so a "Mycket bra" wine never takes
+  # the place of a "Perfekt" one. Bands of _includes/wine-live-card.html.
+  BADGE_BANDS             = [90, 80, 70].freeze
   @usage = Hash.new(0)
+
+  def self.badge_band(rec)
+    pct = (rec['score'].to_f * 100).round
+    BADGE_BANDS.find { |b| pct >= b } || 0
+  end
 
   def self.usage
     @usage
@@ -90,7 +100,8 @@ module Savino
       pool.delete(top)
     end
     while picked.length < count && !pool.empty?
-      choice = pool.max_by do |r|
+      band = pool.map { |r| badge_band(r) }.max
+      choice = pool.select { |r| badge_band(r) == band }.max_by do |r|
         r['score'].to_f -
           DIVERSITY_PENALTY * repeat_use(r, home_country) -
           GRAPE_REPEAT_PENALTY * picked.count { |p| same_grape?(p, r) } -
