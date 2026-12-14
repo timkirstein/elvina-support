@@ -16,12 +16,18 @@ sections:
   - title: "Mjuk ost och vitmögelost"
     intro: "Brie, camembert och krämiga vitmögelostar är milda och feta. De behöver syra, inte tanniner."
     text: "Krämiga vitmögelostar blir lätt tvåliga mot tanninrika röda viner. Välj ett friskt vitt vin med lite fyllighet, som Chablis, en vit Bourgogne eller en torr Riesling, eller champagne – bubblorna rensar munnen efter den feta osten. Vill du ha rött är en lätt Pinot Noir det säkraste."
+    posts:
+      - /blogg/vin-till-brie/
   - title: "Hårdost"
     intro: "Lagrad Västerbotten, Präst, comté, gouda och parmesan klarar mer kraft."
     text: "Ju äldre och hårdare osten är, desto mer klarar den. Ung, mild hårdost passar till ett friskt vitt vin, medan lagrad Västerbotten, Präst och comté passar till ett fylligt vitt vin eller ett moget rött. Parmesan och lagrad pecorino är salta och kristalliga och passar till italienskt rött vin som Chianti eller Barolo. Till smält ost, som raclette och fondue, är ett friskt vitt vin från Alperna klassikern."
+    posts:
+      - /blogg/vin-till-hardost/
   - title: "Blåmögelost"
     intro: "Roquefort, gorgonzola och Stilton är salta och kraftiga – de vill ha sött."
     text: "Blåmögelost är en av få ostar som verkligen kräver sött vin. Saltet och den skarpa mögelsmaken balanseras av sötma, och klassikerna är Sauternes till Roquefort och portvin till Stilton. En söt Riesling Auslese, Tokaji eller Vin Santo fungerar också. Torrt rött vin blir ofta beskt mot blåmögelost."
+    posts:
+      - /blogg/vin-till-blamogelost/
   - title: "Getost"
     intro: "Färsk, syrlig chèvre vill ha Sauvignon Blanc."
     text: "Färsk getost är syrlig, frisk och örtig, och den klassiska kombinationen är Sauvignon Blanc från Loire, som Sancerre. Lagrad getost klarar lite mer fyllighet, som en Chenin Blanc. Till varm getost med honung passar ett vin med en antydan till sötma."
