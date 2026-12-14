@@ -34,6 +34,20 @@ layout: default
     </nav>
     {% endif %}
 
+    {%- comment -%}
+      Hub pages (layout: hub) that are live; hub_gate.rb keeps a hub out of
+      site.pages until three of its guides are published.
+    {%- endcomment -%}
+    {%- assign index_hubs = site.pages | where: "layout", "hub" | sort: "title" -%}
+    {%- if index_hubs.size > 0 %}
+    <nav class="category-hubs blog-index-hubs" aria-label="Guider">
+      <span class="eyebrow">Guider</span>
+      {%- for hub in index_hubs %}
+      <a href="{{ hub.url | relative_url }}">{{ hub.title | split: " – " | first }}</a>
+      {%- endfor %}
+    </nav>
+    {%- endif %}
+
     {% if site.posts.size > 0 %}
     {% include blog-search.html %}
     <div class="post-grid">
