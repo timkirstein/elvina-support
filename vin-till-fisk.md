@@ -22,6 +22,7 @@ sections:
     intro: "Fet fisk klarar mer fyllighet, och ibland ett lätt rött vin. Se också vår stora guide till vin till lax."
     text: "Läs hela [guiden till vin till lax](/blogg/vin-till-lax/) med ugnsbakad, grillad, gravad och rökt lax."
     posts:
+      - /blogg/vin-till-rokt-lax/
       - /blogg/vin-till-ugnsbakad-lax/
       - /blogg/vin-till-lax-med-hollandaise/
   - title: "Röding"
