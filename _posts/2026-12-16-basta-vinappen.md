@@ -65,7 +65,7 @@ Vinbetyget samlar betyg från vinskribenter och tidningar på vinerna i Systembo
 Elvina är vår egen app. Den är byggd för frågan "vilket vin passar till det här?".
 
 - **Bra på:** beskriv rätten, så får du vinförslag ur din egen vinkällare eller ur Systembolagets sortiment i den butik du valt – med betyg för hur väl vinet passar till just den rätten. Varje vin i källaren får smakprofil och drickfönster, och du kan importera samlingen från Excel eller CellarTracker. Med Premium kan du fotografera restaurangens vinlista, fråga AI-sommeliern och se vad källaren är värd.
-- **Saknar:** inga betyg från andra användare som hos Vivino, och ingen beställning – köpet gör du hos Systembolaget. Än så länge bara för iPhone. Gratisversionen rymmer tio viner i källaren.
+- **Saknar:** inga betyg från andra användare som hos Vivino, och ingen beställning – köpet gör du hos Systembolaget. Gratisversionen rymmer tio viner i källaren.
 - **Pris:** gratis grundfunktioner utan konto. Premium kostar 79 kr i månaden eller 599 kr om året.
 
 ## Vilken vinapp ska jag välja?
