@@ -32,8 +32,8 @@ Systembolagets egen app är gratis och den självklara appen för själva köpet
 
 Vivino är världens största vinapp, med tiotals miljoner användare som betygsätter vin.
 
-- **Bra på:** skanna etiketten och se snittbetyg, pris och smaknoter direkt. Bra för att minnas viner du druckit och se vad andra tycker.
-- **Saknar:** betygen kommer från användare och väger in smak, pris och förväntningar på en gång. Köpdelen är byggd för länder där vinhandlare får sälja direkt till dig – i Sverige köper du i stället på Systembolaget. Vissa funktioner, som att skanna flera flaskor eller en vinlista, kräver Premium.
+- **Bra på:** skanna etiketten och se snittbetyg, pris och smaknoter direkt. Bra för att minnas viner du druckit och se vad andra tycker. Du kan också köpa vin i appen från Vivinos handlare och få det hemskickat – även viner som inte finns på Systembolaget.
+- **Saknar:** betygen kommer från användare och väger in smak, pris och förväntningar på en gång. Vinerna i butiken är Vivinos egna urval, så appen säger inte vad som finns i din Systembolagsbutik. Vissa funktioner, som att skanna flera flaskor eller en vinlista, kräver Premium.
 - **Pris:** gratis, med Premium som abonnemang.
 
 ## CellarTracker – för den stora samlingen
@@ -71,7 +71,7 @@ Elvina är vår egen app. Den är byggd för frågan "vilket vin passar till det
 ## Vilken vinapp ska jag välja?
 
 - **Du vill handla smidigt:** Systembolagets app.
-- **Du vill se vad andra tycker om en flaska:** Vivino.
+- **Du vill se vad andra tycker om en flaska, eller köpa vin utanför Systembolaget:** Vivino.
 - **Du vill ha experternas favoriter på Systembolaget:** Vinbetyget.
 - **Du har en stor samling och vill ha full kontroll:** CellarTracker eller InVintory.
 - **Du vill veta vilket vin som passar till maten:** Elvina.
