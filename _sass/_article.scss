@@ -397,3 +397,15 @@ article.post {
     }
   }
 }
+
+/* Italiana har bara en tunn vikt och blir svårläst i ingressens storlek på
+   små skärmar – där byter vi till Manrope. */
+@media (max-width: 640px) {
+  .post-lead {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.55;
+    letter-spacing: 0;
+  }
+}
