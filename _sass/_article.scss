@@ -398,8 +398,9 @@ article.post {
   }
 }
 
-/* Italiana har bara en tunn vikt och blir svårläst i ingressens storlek på
-   små skärmar – där byter vi till Manrope. */
+/* Italiana har bara en tunn vikt och blir svårläst i brödtextstorlek på
+   små skärmar – där byter ingress, citat och bildtexter till Manrope.
+   Rubrikerna behåller Italiana. Bloggingressen: se _blog-index.scss. */
 @media (max-width: 640px) {
   .post-lead {
     font-family: var(--sans);
@@ -407,5 +408,17 @@ article.post {
     font-size: 18px;
     line-height: 1.55;
     letter-spacing: 0;
+  }
+
+  .body blockquote {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.55;
+  }
+
+  .hero-fig figcaption {
+    font-family: var(--sans);
+    font-size: 13px;
   }
 }

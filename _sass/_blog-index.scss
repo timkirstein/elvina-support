@@ -139,3 +139,14 @@
   .blog-index-wrap { padding: 36px 20px 64px; }
   .post-grid { grid-template-columns: 1fr; }
 }
+
+/* Italiana blir svårläst i brödtextstorlek på mobil (se _article.scss). */
+@media (max-width: 640px) {
+  .blog-index-header p {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.55;
+    letter-spacing: 0;
+  }
+}
