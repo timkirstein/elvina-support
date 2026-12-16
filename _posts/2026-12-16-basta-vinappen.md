@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bästa vinappen 2026 – sex vinappar jämförda"
+title: "Bästa vinappen 2027 – sex vinappar jämförda"
 description: "Vilken vinapp ska du välja i Sverige? Vi jämför Systembolagets app, Vivino, CellarTracker, InVintory, Vinbetyget och Elvina – vad de är bra på, vad de saknar och vad de kostar."
 lead: "Det finns många vinappar, men de löser olika problem. Här jämför vi sex av de vanligaste i Sverige – utifrån vad du faktiskt vill göra."
 date: 2026-12-16
