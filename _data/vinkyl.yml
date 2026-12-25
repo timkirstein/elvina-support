@@ -1,0 +1,116 @@
+# Produkter och länkar till /blogg/vinkyl-guide/.
+#
+# - affiliateUrl tom: vanlig länk (url) utan reklammärkning.
+# - affiliateUrl ifylld: länken får rel="sponsored nofollow", märkningen
+#   "Reklam" och en förklaring visas högst upp på sidan. Allt sker automatiskt.
+# - Ordningen på sidan styrs av typ och antal flaskor, aldrig av provision
+#   (se _includes/vinkyl-tabell.html).
+# - Okänd uppgift: skriv TODO. Då stoppas produktionsbygget
+#   (_plugins/guide_kontroll.rb), så att inget TODO kan publiceras.
+# - matt: bredd × höjd × djup i cm (lägsta höjd om fötterna är justerbara).
+# - flaskor: tillverkarens eller butikens uppgift. prisdatum: ÅÅÅÅ-MM-DD.
+# - Haiers ljudnivå kommer från haier-europe.com/sv_SE (saknas hos Tretti).
+
+- namn: "Temptech Oslo OZF60DB"
+  typ: "Integrerad"
+  placering: "i högskåp"
+  butik: "Temptech"
+  pris: 19990
+  matt: "59,3 × 59,5 × 56,5"
+  flaskor: 24
+  db: 37
+  zoner: 2
+  url: "https://temptech.se/produkt/temptech-oslo-ozf60db-vinkyl/"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"
+
+- namn: "Temptech Oslo OX60DRB-24"
+  typ: "Integrerad"
+  placering: "under bänk"
+  butik: "Temptech"
+  pris: 21990
+  matt: "59,5 × 81,5 × 58,5"
+  flaskor: 46
+  db: 38
+  zoner: 2
+  url: "https://temptech.se/produkt/temptech-oslo-ox60drb-24-vinkyl/"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"
+
+- namn: "Cavin Arctic Collection 15S"
+  typ: "Inbyggd"
+  placering: "under bänk"
+  butik: "Vinkylen.se"
+  pris: 4995
+  matt: "14,8 × 82 × 57,5"
+  flaskor: 8
+  db: 39
+  zoner: 1
+  url: "https://www.vinkylen.se/p/inbyggbar-vinkyl-arctic-collection-15s-fullglass-black"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"
+
+- namn: "Cavin Arctic Collection 30D"
+  typ: "Inbyggd"
+  placering: "under bänk"
+  butik: "Vinkylen.se"
+  pris: 8295
+  matt: "29,5 × 82 × 57,5"
+  flaskor: 18
+  db: 40
+  zoner: 2
+  url: "https://www.vinkylen.se/p/inbyggbar-vinkyl-arctic-collection-30d-fullglass-black"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"
+
+- namn: "La Sommelière 12SILENCE"
+  typ: "Liten"
+  placering: "fristående"
+  butik: "Temptech"
+  pris: 2990
+  matt: "34,5 × 47,9 × 51"
+  flaskor: 12
+  db: 25
+  zoner: 1
+  url: "https://temptech.se/produkt/la-sommeliere-12silence-vinkyl/"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"
+
+- namn: "Cavin Northern Collection 14"
+  typ: "Liten"
+  placering: "fristående"
+  butik: "Vinkylen.se"
+  pris: 4295
+  matt: "27,3 × 84,5 × 55"
+  flaskor: 14
+  db: 26
+  zoner: 1
+  url: "https://www.vinkylen.se/p/fristaende-termoelektrisk-vinkyl-northern-collection-14-black"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"
+
+- namn: "Haier HWS42GDAU1"
+  typ: "Fristående"
+  placering: "på golv"
+  butik: "Tretti"
+  pris: 13990
+  matt: "49,7 × 82 × 58,5"
+  flaskor: 42
+  db: 37
+  zoner: 2
+  url: "https://www.tretti.se/p/HWS42GDAU1/vitvaror/kyl-frys/kylskap/vinkyl/"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"
+
+- namn: "Temptech Classique CL120DB"
+  typ: "Fristående"
+  placering: "på golv"
+  butik: "Temptech"
+  pris: 17990
+  matt: "59,5 × 121,5 × 69,5"
+  flaskor: 94
+  db: 39
+  zoner: 2
+  url: "https://temptech.se/produkt/temptech-classique-cl120db-vinkyl/"
+  affiliateUrl: ""
+  prisdatum: "2026-12-25"

@@ -17,7 +17,7 @@ Börja med frågan, inte med appen. De flesta vinappar är bra på en eller två
 
 - **Handla:** se pris, lagersaldo och beställa till din butik.
 - **Betyg:** veta vad andra – eller experterna – tycker om ett vin.
-- **Vinkällare:** hålla koll på flaskorna du har hemma och när de ska drickas.
+- **Vinkällare:** hålla koll på flaskorna du har hemma och när de ska drickas. Saknar du plats för dem kan du läsa [guiden till vinkylar](/blogg/vinkyl-guide/).
 - **Mat:** få veta vilket vin som passar till det du ska äta.
 
 ## Systembolagets app – bäst för att handla

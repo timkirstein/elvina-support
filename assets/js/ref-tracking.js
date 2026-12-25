@@ -146,8 +146,32 @@ function attachDownloadClickTracking() {
   });
 }
 
+/**
+ * Klick från en köpguide till en butik (data-track="shop_click"). Skickas bara
+ * till Analytics, och bara efter samtycke.
+ */
+function attachShopClickTracking() {
+  document.addEventListener("click", async (event) => {
+    const target = event.target.closest('[data-track="shop_click"]');
+    if (!target) return;
+    if (!hasAnalyticsConsent()) return;
+
+    const { product, shop, sponsored } = target.dataset;
+    const { analytics, logEvent } = await getFirebaseHandles();
+    logEvent(analytics, "shop_click", {
+      ...MARKET_PARAMS,
+      product: product || "unknown",
+      shop: shop || "unknown",
+      sponsored: sponsored === "true" ? "yes" : "no",
+      page: window.location.pathname,
+      ...utmEventParams(),
+    });
+  });
+}
+
 function init() {
   attachDownloadClickTracking();
+  attachShopClickTracking();
 
   if (hasAnalyticsConsent()) {
     trackLandingPageRef();
