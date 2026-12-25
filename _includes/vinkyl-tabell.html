@@ -1,0 +1,30 @@
+{%- comment -%}
+  Jämförelsetabell från _data/vinkyl.yml. Ordning: typ, sedan antal flaskor.
+  Under 720 px blir varje rad ett kort (se _sass/_guide.scss).
+  Inga tomma rader i HTML-delen: kramdown skulle annars dela upp tabellen.
+{%- endcomment -%}
+{%- assign vt_typer = "Integrerad,Inbyggd,Liten,Fristående" | split: "," -%}
+{%- assign vt_aldst = site.data.vinkyl | sort: "prisdatum" | first -%}
+{%- assign vt_man = vt_aldst.prisdatum | date: "%-m" | minus: 1 -%}
+<div class="vinkyl-tabell">
+<p class="vinkyl-datum">Priser och uppgifter senast kontrollerade {{ vt_aldst.prisdatum | date: "%-d" }} {{ site.months[vt_man] }} {{ vt_aldst.prisdatum | date: "%Y" }}. Mått är bredd × höjd × djup.</p>
+<table role="table">
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Modell</th><th role="columnheader" scope="col">Flaskor</th><th role="columnheader" scope="col">Zoner</th><th role="columnheader" scope="col">Mått</th><th role="columnheader" scope="col">Ljud</th><th role="columnheader" scope="col">Pris</th></tr></thead>
+<tbody role="rowgroup">
+{%- for t in vt_typer -%}
+{%- assign vt_rader = site.data.vinkyl | where: "typ", t | sort: "flaskor" -%}
+{%- for p in vt_rader -%}
+{%- assign vt_tusen = p.pris | divided_by: 1000 -%}
+{%- assign vt_rest = p.pris | modulo: 1000 | prepend: "00" | slice: -3, 3 %}
+<tr role="row"><th role="rowheader" scope="row"><span class="vinkyl-typ">{{ p.typ }}, {{ p.placering }}</span>{{ p.namn }}</th><td role="cell" data-label="Flaskor">{{ p.flaskor }}</td><td role="cell" data-label="Zoner">{{ p.zoner }}</td><td role="cell" data-label="Mått">{{ p.matt }} cm</td><td role="cell" data-label="Ljud">{{ p.db }} dB</td><td role="cell" data-label="Pris"><span class="vinkyl-pris">{{ vt_tusen }}&nbsp;{{ vt_rest }}&nbsp;kr</span><span class="vinkyl-lank">
+{%- if p.affiliateUrl and p.affiliateUrl != "" -%}
+<span class="reklam-marke">Reklam</span><a href="{{ p.affiliateUrl | escape }}" target="_blank" rel="sponsored nofollow noopener" data-track="shop_click" data-product="{{ p.namn | escape }}" data-shop="{{ p.butik | escape }}" data-sponsored="true">Se hos {{ p.butik }}</a>
+{%- else -%}
+<a href="{{ p.url | escape }}" target="_blank" rel="noopener" data-track="shop_click" data-product="{{ p.namn | escape }}" data-shop="{{ p.butik | escape }}" data-sponsored="false">Se hos {{ p.butik }}</a>
+{%- endif -%}
+</span></td></tr>
+{%- endfor -%}
+{%- endfor %}
+</tbody>
+</table>
+</div>

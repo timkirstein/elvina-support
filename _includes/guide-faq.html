@@ -1,0 +1,6 @@
+{%- comment -%} Vanliga frågor från front matter (faq), samma utseende som i pillar-mallen {%- endcomment -%}
+<div class="pillar-faq guide-faq">
+{%- for item in page.faq %}
+<details><summary>{{ item.q }}</summary><p>{{ item.a }}</p></details>
+{%- endfor %}
+</div>
