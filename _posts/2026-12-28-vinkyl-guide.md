@@ -4,7 +4,7 @@ title: "Vinkyl: så väljer du rätt"
 seo_title: "Vinkyl: integrerad, inbyggd eller fristående?"
 description: "Integrerad, inbyggd eller fristående vinkyl? Se skillnaderna, vad en liten vinkyl rymmer och jämför mått, ljudnivå och pris på åtta modeller."
 lead: "Platsen avgör vilken typ du kan ha. Sedan handlar valet om antal flaskor, temperatur och ljud."
-date: 2026-12-25
+date: 2026-12-28
 category: Guide
 permalink: /blogg/vinkyl-guide/
 # Tillägg i mallen som bara den här sidan använder
