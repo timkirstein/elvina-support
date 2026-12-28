@@ -48,6 +48,7 @@ Grundfunktionerna är gratis. Premium-abonnemang: 69 SEK/månad eller 599 SEK/å
 {%- endif %}
 - Vin till ost, guide efter osttyp (vitmögel, hårdost, blåmögel, getost, ostbricka): https://elvina.se/blogg/vin-till-ost/
 - Vin till matlagning, vilket vin du ska ha i rödvinssås, risotto och grytor: https://elvina.se/blogg/vin-till-matlagning/
+- Vinkyl, köpguide till integrerade, inbyggda, små och fristående vinkylar: https://elvina.se/blogg/vinkyl-guide/
 - Integritet: https://elvina.se/privacy.html
 - Villkor: https://elvina.se/terms.html
 - Kontakt: hej@elvina.se

@@ -1,0 +1,124 @@
+/* Köpguider: innehållsförteckning, jämförelsetabell, illustrationer och reklammärkning. */
+
+.reklam-info {
+  max-width: var(--reading-width);
+  margin: 24px 0 0;
+  padding: 14px 18px;
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.guide-innehall {
+  margin: 0 0 32px;
+  padding: 20px 24px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+
+  p { margin: 0 0 8px; font-size: 15px; font-weight: 700; }
+  ul { margin: 0; padding-left: 20px; font-size: 16px; }
+}
+
+/* Rubriken ska inte hamna under det klistrade sidhuvudet vid ankarlänkar */
+.body h2[id] { scroll-margin-top: 96px; }
+
+.body .guide-fig {
+  margin: 28px 0;
+
+  img { max-width: 100%; display: block; }
+  figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+}
+
+.guide-faq { margin: 0 0 32px; }
+
+.vinkyl-tabell {
+  margin: 0 0 32px;
+
+  .vinkyl-datum { font-size: 14px; color: var(--ink-2); margin-bottom: 14px; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border: 1px solid var(--line);
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  th, td {
+    padding: 12px 10px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--line);
+  }
+
+  thead th { font-size: 13px; color: var(--ink-2); }
+  tbody th { font-weight: 700; }
+  .vinkyl-lank { display: block; margin-top: 4px; }
+}
+
+.vinkyl-typ { display: block; font-size: 12px; font-weight: 500; color: var(--ink-2); }
+.vinkyl-pris { font-weight: 700; white-space: nowrap; }
+
+.reklam-marke {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 2px 7px;
+  background: var(--ink);
+  color: var(--white);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* På bred skärm får tabellen gå utanför läsbredden, men inte utanför huvudbilden */
+@media (min-width: 1000px) {
+  .vinkyl-tabell { width: 880px; }
+  .vinkyl-tabell td { white-space: nowrap; }
+}
+
+@media (max-width: 720px) {
+  .vinkyl-tabell {
+    table { display: block; background: none; border: 0; font-size: 16px; }
+    tbody { display: grid; gap: 14px; }
+
+    /* Kolumnrubrikerna finns kvar för skärmläsare */
+    thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    tbody tr {
+      display: block;
+      padding: 16px 18px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    tbody th { display: block; padding: 0 0 8px; border: 0; font-size: 17px; }
+    .vinkyl-typ { font-size: 13px; }
+
+    td {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 12px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--line);
+
+      &::before { content: attr(data-label); color: var(--ink-2); }
+      &:last-child { border-bottom: 0; }
+      .vinkyl-lank { flex-basis: 100%; margin: 0; }
+      a { display: inline-block; padding: 8px 0; }
+    }
+  }
+}
+
+.convert--enkel { grid-template-columns: 1fr; }

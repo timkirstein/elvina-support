@@ -1,0 +1,8 @@
+{%- comment -%} Kort förklaring högst upp när minst en produkt har affiliateUrl {%- endcomment -%}
+{%- assign ri_annonser = 0 -%}
+{%- for p in site.data[include.data] -%}
+  {%- if p.affiliateUrl and p.affiliateUrl != "" -%}{%- assign ri_annonser = ri_annonser | plus: 1 -%}{%- endif -%}
+{%- endfor -%}
+{%- if ri_annonser > 0 -%}
+<p class="reklam-info"><strong>Reklam:</strong> Några av länkarna på sidan är annonslänkar, och de är märkta ”Reklam”. Elvina får provision om du handlar via dem. Provisionen påverkar varken urvalet eller ordningen.</p>
+{%- endif -%}

@@ -12,6 +12,9 @@ layout: default
     <p class="post-lead">{{ page.lead }}</p>
     {% endif %}
 
+    {%- comment -%} Reklamförklaring, visas bara när någon produkt har affiliateUrl {%- endcomment -%}
+    {% if page.produkter %}{% include reklam-info.html data=page.produkter %}{% endif %}
+
     {% if page.hero.src %}
     <figure class="hero-fig">
       <div class="frame">
@@ -55,13 +58,14 @@ layout: default
     {%- endif -%}
     {%- endfor %}
 
-    {% include conversion-card.html %}
+    {% if page.cta == "vinkyl" %}{% include conversion-card-vinkyl.html %}{% else %}{% include conversion-card.html %}{% endif %}
 
     <div class="back-link">
       <a href="/blogg/">← Tillbaka till bloggen</a>
     </div>
 
-    {% include related-posts.html %}
+    {%- comment -%} hide_related: true för sidor där inga vininlägg får visas {%- endcomment -%}
+    {% unless page.hide_related %}{% include related-posts.html %}{% endunless %}
 
   </div>
 </article>
