@@ -36,6 +36,8 @@ faq:
 - **Har du färre än 15 flaskor och ont om plats?** Då räcker en liten vinkyl.
 - **Har du golvyta och många flaskor?** En fristående vinkyl ger oftast mest plats för pengarna.
 
+{% include vinkyl-snabblista.html %}
+
 <nav class="guide-innehall" aria-label="Innehåll" markdown="1">
 Innehåll
 

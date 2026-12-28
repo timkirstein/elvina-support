@@ -12,9 +12,6 @@ layout: default
     <p class="post-lead">{{ page.lead }}</p>
     {% endif %}
 
-    {%- comment -%} Reklamförklaring, visas bara när någon produkt har affiliateUrl {%- endcomment -%}
-    {% if page.produkter %}{% include reklam-info.html data=page.produkter %}{% endif %}
-
     {% if page.hero.src %}
     <figure class="hero-fig">
       <div class="frame">

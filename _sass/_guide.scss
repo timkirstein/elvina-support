@@ -1,16 +1,5 @@
 /* Köpguider: innehållsförteckning, jämförelsetabell, illustrationer och reklammärkning. */
 
-.reklam-info {
-  max-width: var(--reading-width);
-  margin: 24px 0 0;
-  padding: 14px 18px;
-  background: var(--white);
-  border: 1px solid var(--line-strong);
-  border-radius: 12px;
-  font-size: 15px;
-  line-height: 1.5;
-}
-
 .guide-innehall {
   margin: 0 0 32px;
   padding: 20px 24px;
@@ -30,6 +19,62 @@
 
   img { max-width: 100%; display: block; }
   figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+}
+
+/* Kort lista högst upp i guiden */
+.body .snabblista {
+  margin: 0 0 32px;
+  padding: 20px 24px 16px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+
+  p, ul, li { margin: 0; }
+  .snabblista-tittel { font-size: 18px; font-weight: 700; }
+  ul { padding: 0; list-style: none; }
+
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+    line-height: 1.35;
+  }
+
+  .snabblista-modell strong { display: block; }
+  .snabblista-modell span { font-size: 14px; color: var(--ink-2); }
+  .snabblista-kjop { display: flex; flex-shrink: 0; align-items: center; justify-content: flex-end; gap: 6px 12px; }
+  .snabblista-pris { font-weight: 700; white-space: nowrap; }
+  .reklam-marke { margin: 0; }
+
+  li a {
+    display: inline-block;
+    box-sizing: border-box;
+    min-width: 226px;
+    padding: 10px 14px;
+    background: var(--green-deep);
+    color: var(--white);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+  }
+
+  .snabblista-fot { padding-top: 12px; font-size: 13px; line-height: 1.5; color: var(--ink-2); }
+}
+
+@media (max-width: 720px) {
+  .body .snabblista {
+    padding: 18px 18px 14px;
+
+    li { display: block; }
+    .snabblista-kjop { flex-wrap: wrap; justify-content: flex-start; margin-top: 8px; }
+    li a { min-width: 0; margin-left: auto; }
+  }
 }
 
 .guide-faq { margin: 0 0 32px; }
@@ -67,11 +112,11 @@
   display: inline-block;
   margin-right: 8px;
   padding: 2px 7px;
-  background: var(--ink);
-  color: var(--white);
+  border: 1px solid var(--line-strong);
+  color: var(--ink-2);
   border-radius: 4px;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 /* På bred skärm får tabellen gå utanför läsbredden, men inte utanför huvudbilden */
