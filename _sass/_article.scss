@@ -86,8 +86,9 @@ article.post {
 
 /* Lead paragraph */
 .post-lead {
-  font-family: var(--serif);
-  font-style: normal;
+  font-family: var(--heading);
+  font-weight: 500;
+  font-style: italic;
   font-size: clamp(20px, 2.2vw, 27px);
   line-height: 1.4;
   color: var(--green-deep);
@@ -116,8 +117,6 @@ article.post {
   }
 
   figcaption {
-    font-family: var(--serif);
-    font-style: normal;
     font-size: 14px;
     color: var(--ink-2);
     margin: 12px auto 0;
@@ -168,8 +167,9 @@ article.post {
   }
 
   h2 {
-    font-family: var(--sans);
-    font-weight: 700;
+    font-family: var(--heading);
+    font-weight: 500;
+    font-style: italic;
     font-size: 28px;
     line-height: 1.2;
     letter-spacing: -0.012em;
@@ -185,6 +185,7 @@ article.post {
       font-family: var(--mono);
       font-size: 13px;
       font-weight: 500;
+      font-style: normal;
       letter-spacing: 0.08em;
       color: var(--green);
     }
@@ -203,8 +204,9 @@ article.post {
     margin: 40px 0;
     padding: 4px 0 4px 24px;
     border-left: 3px solid var(--green);
-    font-family: var(--serif);
-    font-style: normal;
+    font-family: var(--heading);
+    font-weight: 500;
+    font-style: italic;
     font-size: 22px;
     line-height: 1.45;
     color: var(--green-deep);
@@ -277,8 +279,9 @@ article.post {
       margin-bottom: 10px;
     }
     h3 {
-      font-family: var(--sans);
-      font-weight: 700;
+      font-family: var(--heading);
+      font-weight: 500;
+      font-style: italic;
       font-size: 22px;
       line-height: 1.25;
       letter-spacing: -0.01em;
@@ -398,27 +401,18 @@ article.post {
   }
 }
 
-/* Italiana har bara en tunn vikt och blir svårläst i brödtextstorlek på
-   små skärmar – där byter ingress, citat och bildtexter till Manrope.
-   Rubrikerna behåller Italiana. Bloggingressen: se _blog-index.scss. */
+/* Ingressen är flera rader löptext på mobil: Manrope, som brödtexten. */
 @media (max-width: 640px) {
   .post-lead {
     font-family: var(--sans);
     font-weight: 400;
+    font-style: normal;
     font-size: 18px;
     line-height: 1.55;
     letter-spacing: 0;
   }
 
-  .body blockquote {
-    font-family: var(--sans);
-    font-weight: 400;
-    font-size: 18px;
-    line-height: 1.55;
-  }
+  .body blockquote { font-size: 19px; }
 
-  .hero-fig figcaption {
-    font-family: var(--sans);
-    font-size: 13px;
-  }
+  .hero-fig figcaption { font-size: 13px; }
 }
