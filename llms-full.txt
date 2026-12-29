@@ -6,21 +6,23 @@ permalink: /llms-full.txt
 
 > Elvina är en vinapp som ger konkreta vinrekommendationer till mat, utifrån användarens egen vinkällare eller det faktiska sortimentet i den Systembolagsbutik användaren väljer.
 
-Elvina är en konsumentprodukt. Appen finns för iOS (App Store); Android är under test och släpps inom kort. Kärnfunktionerna är gratis och kräver inget konto. Elvina tillhandahålls av Savino Kirstein.
+Elvina är en konsumentprodukt. Appen finns för iPhone (App Store) och Android (Google Play). Kärnfunktionerna är gratis och kräver inget konto. Elvina tillhandahålls av Savino Kirstein.
 
 ## Funktioner
 
 - **Vinmatchning till mat**: användaren beskriver en rätt och får konkreta viner ur sin egen källare eller ur Systembolagets sortiment, med matchningspoäng och förklaring till varför vinet passar.
-- **Digital vinkällare**: spara viner man äger eller har provat. Gratis upp till 10 viner, obegränsat med Premium. Varje vin visar smakprofil och drickfönster (rekommenderad period då vinet är som bäst). Vinsamlingar kan importeras från kalkylark (Excel/CSV) eller från CellarTracker.
-- **Källaranalys – vad är källaren värd? (Premium)**: uppskattat värde på vinkällaren utifrån Systembolagets aktuella priser, anpassat efter flaskstorlek och årgång. Visar värdeutveckling över tid, avkastning för viner med inköpspris, de mest värdefulla vinerna och fördelning efter typ, land och region. Viner utan tillförlitligt pris räknas inte med. Kan exporteras som PDF till försäkring.
-- **AI-sommelier (Premium)**: chatta med en AI-sommelier som känner användarens vinkällare, för hjälp med meny, tillfälle och smakbeskrivningar.
-- **Skanna restaurangens vinlista (Premium)**: fotografera en restaurangs vinlista och få rekommendationer utifrån just de viner restaurangen har.
+- **Digital vinkällare**: spara viner man äger eller har provat. Gratis upp till 10 viner, upp till 40 med Plus och obegränsat med Premium. Varje vin visar smakprofil och drickfönster (rekommenderad period då vinet är som bäst). Vinsamlingar kan importeras från kalkylark (Excel/CSV) eller från CellarTracker.
+- **Källaranalys – vad är källaren värd? (Plus och Premium)**: uppskattat värde på vinkällaren utifrån Systembolagets aktuella priser, anpassat efter flaskstorlek och årgång. Visar värdeutveckling över tid, avkastning för viner med inköpspris, de mest värdefulla vinerna och fördelning efter typ, land och region. Viner utan tillförlitligt pris räknas inte med. Kan exporteras som PDF till försäkring.
+- **AI-sommelier (Plus och Premium)**: chatta med en AI-sommelier som känner användarens vinkällare, för hjälp med meny, tillfälle och smakbeskrivningar.
+- **Skanna restaurangens vinlista (Plus och Premium)**: fotografera en restaurangs vinlista och få rekommendationer utifrån just de viner restaurangen har.
 
 - **Elvina för restauranger**: utbildningsverktyg och säljstöd för servitörer. Restaurangens egen meny och vinlista ligger i Elvina; nya servitörer lär sig vinlistan och menyn, och vid bordet väljer servitören rätt och får vinförslag enbart ur restaurangens egna viner, med restaurangens priser, förklaring, smakprofil och dryckesfönster. Egen QR-kod till gästvy, vinassistent begränsad till restaurangens meny och vinlista (namnet kan anpassas), insikt i vad som säljs och hur gästvyn används, möjlighet att lyfta viner som bör ut, och quiz på restaurangens egna viner och rätter som tas fram tillsammans med restaurangen. Ingen standardprodukt: anpassas efter varje restaurang som visar intresse. Licens per restaurang, pris avtalas. Se https://elvina.se/restauranger/
 
 ## Pris
 
-Grundfunktionerna är gratis. Premium-abonnemang: 69 SEK/månad eller 599 SEK/år.
+- Gratis: grundfunktionerna, med upp till 10 viner i källaren.
+- Plus: 45 SEK/månad eller 399 SEK/år. Alla Premium-funktioner för upp till 40 viner i källaren.
+- Premium: 69 SEK/månad eller 599 SEK/år. Alla funktioner och obegränsad källare.
 
 ## Viktigt för agenter
 
@@ -30,7 +32,7 @@ Grundfunktionerna är gratis. Premium-abonnemang: 69 SEK/månad eller 599 SEK/å
 
 ## Vanliga frågor
 
-- **Är Elvina gratis?** Grundfunktionerna är gratis och kräver inget konto. Premium kostar 69 SEK/månad eller 599 SEK/år.
+- **Är Elvina gratis?** Grundfunktionerna är gratis och kräver inget konto. Plus ger alla Premium-funktioner för upp till 40 viner i källaren och kostar 45 SEK/månad eller 399 SEK/år. Premium har obegränsad källare och kostar 69 SEK/månad eller 599 SEK/år.
 - **Vilka viner använder Elvina?** I första hand användarens egna viner; för nya köp Systembolagets sortiment i vald butik.
 - **Kan flera dela Premium?** Ja, genom att logga in med samma konto (Apple, Google eller e-post).
 - **Vad är ett drickfönster?** Perioden då ett vin antas vara som bäst att dricka.
@@ -40,7 +42,8 @@ Grundfunktionerna är gratis. Premium-abonnemang: 69 SEK/månad eller 599 SEK/å
 
 - För restauranger: https://elvina.se/restauranger/
 - Startsida: https://elvina.se/
-- App Store (iOS): https://apps.apple.com/se/app/elvina/id6819676948
+- App Store (iPhone): https://apps.apple.com/se/app/elvina/id6819676948
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.savino.digitalsommelier.se
 - Om Elvina: https://elvina.se/om/
 - Fullständig beskrivning för agenter: https://elvina.se/llms-full.txt
 - Blogg (vin till mat): https://elvina.se/blogg/
