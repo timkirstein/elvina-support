@@ -21,7 +21,8 @@
   --gold:            #7A5B33;  // brons – Premium
 
   --sans:  'Manrope', system-ui, sans-serif;
-  --serif: 'Italiana', Georgia, serif;
+  --serif: 'Italiana', Georgia, serif; /* stora rubriker, tunn vikt */
+  --heading: 'Playfair Display', Georgia, serif; /* mindre rubriker, ingress, citat */
   --mono:  'JetBrains Mono', monospace;
 
   --reading-width: 680px;

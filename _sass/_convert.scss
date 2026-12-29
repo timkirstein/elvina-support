@@ -26,7 +26,8 @@
     z-index: 1;
 
     h3 {
-      font-family: var(--serif);
+      font-family: var(--heading);
+      font-weight: 500;
       font-style: italic;
       font-size: clamp(28px, 3vw, 40px);
       line-height: 1.05;
