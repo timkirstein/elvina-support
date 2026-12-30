@@ -30,11 +30,13 @@ sections:
     posts:
       - /blogg/vin-till-oxfile-med-svampsas/
   - title: "Grillad oxfilé"
-    text: |
-      Grillen ger rökighet och en mörk stekyta, så vinet kan vara lite kraftigare än till stekt oxfilé. Malbec från Argentina, Ribera del Duero och Syrah är bra val. Oxfilé är magrare än entrecôte, så du behöver ändå inte det strävaste vinet.
+    intro: "Grillen ger rökighet och en mörk stekyta, så vinet kan vara lite kraftigare än till stekt oxfilé. Malbec från Argentina, Ribera del Duero och röda viner från Rhône är bra val. Oxfilé är magrare än entrecôte, så du behöver ändå inte det strävaste vinet."
+    posts:
+      - /blogg/vin-till-grillad-oxfile/
   - title: "Biff Wellington"
-    text: |
-      Helstekt oxfilé i smördeg med svampfyllning är en festrätt med många smaker på samma gång: mört kött, jordig svamp och smörig deg. Pinot Noir från Bourgogne är det eleganta valet. Vill du ha mer fyllighet passar en mogen Bordeaux från Saint-Émilion, särskilt om du serverar rödvinssås till.
+    intro: "Helstekt oxfilé i smördeg med svampfyllning är en festrätt med många smaker på samma gång: mört kött, jordig svamp och smörig deg. Pinot Noir från Bourgogne är det eleganta valet. Vill du ha mer fyllighet passar en mogen Bordeaux från Saint-Émilion, särskilt om du serverar rödvinssås till."
+    posts:
+      - /blogg/vin-till-biff-wellington/
   - title: "Biff Rydberg"
     intro: "Tärnad oxfilé med potatis, lök, äggula och senapsgrädde. Ett medelfylligt rött vin med mogen frukt, som Rioja Reserva eller Côtes du Rhône."
     posts:
