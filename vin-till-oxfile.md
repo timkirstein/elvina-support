@@ -22,11 +22,11 @@ sections:
     posts:
       - /blogg/vin-till-oxfile-med-bearnaise/
   - title: "Oxfilé med pepparsås"
-    intro: "Hetta från pepparn och rundhet från grädden. Ett rött vin med mogen frukt och egen kryddighet, som Syrah från norra Rhône. Undvik hög alkohol och sträva tanniner, som gör att pepparn känns hetare."
+    intro: "Hetta från pepparn och rundhet från grädden. Ett rött vin med mogen frukt, som Côtes du Rhône, Syrah eller en mjuk Bordeaux med Merlot. Undvik hög alkohol och sträva tanniner, som gör att pepparn känns hetare."
     posts:
       - /blogg/vin-till-oxfile-med-pepparsas/
   - title: "Oxfilé med svampsås"
-    intro: "Jordiga smaker och mycket umami. Pinot Noir från Bourgogne till en gräddig svampsås, eller en mogen Barolo till Karl Johan och tryffel."
+    intro: "Jordiga smaker och mycket umami. Pinot Noir från Bourgogne eller en mjuk Bordeaux med Merlot till en gräddig svampsås, och en mogen Barolo till Karl Johan och tryffel."
     posts:
       - /blogg/vin-till-oxfile-med-svampsas/
   - title: "Grillad oxfilé"
