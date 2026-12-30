@@ -18,23 +18,17 @@ sections:
     posts:
       - /blogg/vin-till-oxfile-med-rodvinssas/
   - title: "Oxfilé med bearnaisesås"
-    text: |
-      Bearnaise är fet och smörig, med syra från vinäger och tydlig smak av dragon. Vinet behöver frisk syra så att helheten inte blir tung, och mjuka tanniner så att det inte tar över det möra köttet.
-
-      - **Rött:** Bordeaux med mycket Merlot, eller Cabernet Franc från Loire, till exempel Chinon. Örtigheten i Cabernet Franc passar dragonen.
-      - **Vitt:** en fyllig Chardonnay från Bourgogne fungerar bra, eftersom den möter smöret i såsen.
+    intro: "Fet och smörig sås med vinäger och dragon. Ett rött vin med frisk syra och mjuka tanniner, som Bordeaux med Merlot eller Cabernet Franc från Loire. En fyllig Chardonnay passar också."
+    posts:
+      - /blogg/vin-till-oxfile-med-bearnaise/
   - title: "Oxfilé med pepparsås"
-    text: |
-      Grönpeppar eller svartpeppar ger hetta, och grädden rundar av. Välj ett rött vin med mogen frukt och egen kryddighet.
-
-      - **Säkra val:** Syrah från norra Rhône, som Crozes-Hermitage, eller en Côtes du Rhône med mycket Grenache.
-      - **Se upp med:** viner med hög alkohol och sträva tanniner. De gör att pepparn känns hetare.
+    intro: "Hetta från pepparn och rundhet från grädden. Ett rött vin med mogen frukt och egen kryddighet, som Syrah från norra Rhône. Undvik hög alkohol och sträva tanniner, som gör att pepparn känns hetare."
+    posts:
+      - /blogg/vin-till-oxfile-med-pepparsas/
   - title: "Oxfilé med svampsås"
-    text: |
-      Kantareller, champinjoner eller Karl Johan ger jordiga smaker och mycket umami. Då passar viner som själva har toner av skog och höst.
-
-      - **Till gräddig svampsås:** Pinot Noir från Bourgogne, med frisk syra och mjuka tanniner.
-      - **Till tryffel eller Karl Johan:** Nebbiolo från Piemonte, gärna en Barolo eller Barbaresco med några år på nacken.
+    intro: "Jordiga smaker och mycket umami. Pinot Noir från Bourgogne till en gräddig svampsås, eller en mogen Barolo till Karl Johan och tryffel."
+    posts:
+      - /blogg/vin-till-oxfile-med-svampsas/
   - title: "Grillad oxfilé"
     text: |
       Grillen ger rökighet och en mörk stekyta, så vinet kan vara lite kraftigare än till stekt oxfilé. Malbec från Argentina, Ribera del Duero och Syrah är bra val. Oxfilé är magrare än entrecôte, så du behöver ändå inte det strävaste vinet.
