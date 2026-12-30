@@ -30,7 +30,7 @@ sections:
     posts:
       - /blogg/vin-till-oxfile-med-svampsas/
   - title: "Grillad oxfilé"
-    intro: "Grillen ger rökighet och en mörk stekyta, så vinet kan vara lite kraftigare än till stekt oxfilé. Malbec från Argentina, Ribera del Duero och Syrah är bra val. Oxfilé är magrare än entrecôte, så du behöver ändå inte det strävaste vinet."
+    intro: "Grillen ger rökighet och en mörk stekyta, så vinet kan vara lite kraftigare än till stekt oxfilé. Malbec från Argentina, Ribera del Duero och röda viner från Rhône är bra val. Oxfilé är magrare än entrecôte, så du behöver ändå inte det strävaste vinet."
     posts:
       - /blogg/vin-till-grillad-oxfile/
   - title: "Biff Wellington"

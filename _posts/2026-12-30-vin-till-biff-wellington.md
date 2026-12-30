@@ -34,7 +34,7 @@ Elvina har hittat viner i Systembolagets sortiment som passar mycket bra till bi
 
 ## Så varierar serveringen och vad det betyder för vinet
 
-Såsen avgör mest. En kraftig rödvinssås behöver ett vin med mer djup, som en mogen Bordeaux från Saint-Émilion eller en Rioja Reserva. Med en lätt sky, eller ingen sås alls, är Pinot Noir från Bourgogne det eleganta valet.
+Såsen avgör mest. En kraftig rödvinssås behöver ett vin med mer djup, som en mogen Bordeaux från Saint-Émilion eller en Rioja Reserva. Med en lätt sky, eller ingen sås alls, är Pinot Noir från Bourgogne det eleganta valet. Cabernet Franc ligger mittemellan, med frisk syra och örtiga toner.
 
 Fyllningen spelar också in. Champinjoner är milda och passar de flesta medelfylliga röda viner. Med Karl Johan eller tryffel blir smaken djupare, och då kan du välja en Barolo med några års lagring.
 
