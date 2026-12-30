@@ -44,6 +44,7 @@ Elvina är en konsumentprodukt. Appen finns för iPhone (App Store) och Android 
 - Vin till kyckling, guide efter tillagning (ugn, grill, gryta, spett, curry): https://elvina.se/blogg/vin-till-kyckling/
 - Vin till fisk, guide efter fisk och tillagning (torsk, lax, röding, fisksoppa, fiskgryta): https://elvina.se/blogg/vin-till-fisk/
 - Vin till lamm, guide efter tillagning (lammstek, lammkarré, lammlägg, lammkotletter): https://elvina.se/blogg/vin-till-lamm/
+- Vin till oxfilé, guide efter sås (rödvinssås, bearnaise, pepparsås, svampsås) och tillagning (grillad, Wellington, Rydberg, råbiff): https://elvina.se/blogg/vin-till-oxfile/
 - Vin till chark och charkbricka, guide efter sort (salami, lufttorkad skinka, paté): https://elvina.se/blogg/vin-till-chark/
 {%- assign asia_hub = site.pages | where: "url", "/blogg/vin-till-asiatisk-mat/" | first -%}
 {%- if asia_hub %}
