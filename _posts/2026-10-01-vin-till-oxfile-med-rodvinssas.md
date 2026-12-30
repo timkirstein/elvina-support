@@ -8,6 +8,9 @@ category: Kött
 permalink: /blogg/vin-till-oxfile-med-rodvinssas/
 pillar: nyar
 dish: "stekt oxfilé med rödvinssås, champinjoner och potatisgratäng"
+wine_types:
+  - { region: "Bordeaux" }
+  - { region: "Rioja", name: "Reserva" }
 hero:
   src: /assets/img/beef_tenderloin.jpg
   alt: "stekt oxfilé med rödvinssås och potatisgratäng"

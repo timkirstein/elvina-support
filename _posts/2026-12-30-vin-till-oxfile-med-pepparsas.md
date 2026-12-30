@@ -7,6 +7,10 @@ date: 2026-12-30
 category: Kött
 permalink: /blogg/vin-till-oxfile-med-pepparsas/
 dish: "stekt oxfilé med krämig pepparsås och potatis"
+wine_types:
+  - { region: "Côtes du Rhône" }
+  - { region: "Rhonedalen", grape: "Syrah" }
+  - { region: "Bordeaux", grape: "Merlot" }
 hero:
   src: /assets/img/oxfile_pepparsas.jpg
   alt: "stekt biff med pepparsås och grönsaker på en mörk tallrik"

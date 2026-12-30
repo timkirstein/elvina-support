@@ -7,6 +7,9 @@ date: 2026-12-28
 category: Kött
 permalink: /blogg/vin-till-biff-rydberg/
 dish: "biff Rydberg med oxfilé, stekt potatis, lök, äggula och senapsgrädde"
+wine_types:
+  - { region: "Rioja", name: "Reserva" }
+  - { region: "Côtes du Rhône" }
 hero:
   src: /assets/img/biff_rydberg.jpg
   alt: "biff Rydberg med oxfilé, stekt potatis, lök och äggula"

@@ -34,7 +34,7 @@ sections:
     posts:
       - /blogg/vin-till-grillad-oxfile/
   - title: "Biff Wellington"
-    intro: "Helstekt oxfilé i smördeg med svampfyllning är en festrätt med många smaker på samma gång: mört kött, jordig svamp och smörig deg. Pinot Noir från Bourgogne är det eleganta valet. Vill du ha mer fyllighet passar en mogen Bordeaux från Saint-Émilion, särskilt om du serverar rödvinssås till."
+    intro: "Helstekt oxfilé i smördeg med svampfyllning är en festrätt med många smaker på samma gång: mört kött, jordig svamp och smörig deg. En mogen Bordeaux med mycket Merlot är det säkra valet, särskilt till rödvinssås. Är såsen lätt passar Pinot Noir från Bourgogne."
     posts:
       - /blogg/vin-till-biff-wellington/
   - title: "Biff Rydberg"

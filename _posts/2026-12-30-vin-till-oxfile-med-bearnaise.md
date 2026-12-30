@@ -7,6 +7,9 @@ date: 2026-12-30
 category: Kött
 permalink: /blogg/vin-till-oxfile-med-bearnaise/
 dish: "stekt oxfilé med bearnaisesås och potatis"
+wine_types:
+  - { region: "Bordeaux", grape: "Merlot" }
+  - { region: "Loiredalen", grape: "Cabernet Franc" }
 hero:
   src: /assets/img/oxfile_bearnaise.jpg
   alt: "oxfilé med krämig sås, potatisgratäng och tomater"

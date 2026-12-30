@@ -7,6 +7,8 @@ date: 2026-12-21
 category: Förrätt
 permalink: /blogg/vin-till-rabiff/
 dish: "råbiff med äggula, kapris, rödlök, rödbetor och pommes frites"
+wine_types:
+  - { region: "Beaujolais" }
 hero:
   src: /assets/img/rabiff.jpg
   alt: "råbiff med äggula och tillbehör"
