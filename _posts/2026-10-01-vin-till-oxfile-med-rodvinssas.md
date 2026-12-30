@@ -15,7 +15,7 @@ hero:
 ---
 **Kort svar:** mogna, rundade tanniner, jordiga toner och god struktur är vad du bör leta efter i vin till oxfilé med rödvinssås.
 
-Oxfilé är köksets mörast kött, och när den paras med en kraftig rödvinssås och champinjoner får man en rätt som är både elegant och fyllig på samma gång. Potatisgratängen tillför en rik, krämig dimension som rundar av helheten. Det här är en av de tryggaste och mest klassiska vinkombinationerna i svensk festmat.
+Oxfilé är kökets möraste kött, och när den paras med en kraftig rödvinssås och champinjoner får man en rätt som är både elegant och fyllig på samma gång. Potatisgratängen tillför en rik, krämig dimension som rundar av helheten. Det här är en av de tryggaste och mest klassiska vinkombinationerna i svensk festmat.
 
 ## Vad du ska leta efter i vinet
 
