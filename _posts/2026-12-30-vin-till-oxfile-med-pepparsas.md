@@ -38,4 +38,6 @@ Grönpeppar är mildare och lite syrligare än svartpeppar. Till en krämig grö
 
 Mängden grädde spelar också in. Ju mer grädde, desto mer syra behöver vinet för att helheten inte ska bli tung. En sås som bygger på fond och konjak är djupare och mindre fet, och klarar ett fylligare vin, till exempel en mogen Bordeaux.
 
+Ett kraftigare vin från södra Rhône, som Châteauneuf-du-Pape, passar bäst när såsen är mild och gräddig. Det har ofta högre alkohol, och den märks mer ju starkare pepparn är.
+
 Rullar du köttet i krossad peppar innan du steker det, som i en klassisk pepparstek, blir hettan starkare. Välj då ett extra fruktigt vin och undvik de kraftigaste och mest alkoholstarka flaskorna.
