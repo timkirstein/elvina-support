@@ -7,6 +7,8 @@ date: 2026-12-30
 category: Kött
 permalink: /blogg/vin-till-biff-wellington/
 dish: "biff Wellington med oxfilé, svampfyllning och rödvinssås"
+wine_types:
+  - { region: "Bordeaux", grape: "Merlot" }
 hero:
   src: /assets/img/biff_wellington.jpg
   alt: "biff Wellington skuren i skivor med rosa oxfilé i smördeg"

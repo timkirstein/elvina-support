@@ -7,6 +7,10 @@ date: 2026-12-30
 category: Kött
 permalink: /blogg/vin-till-grillad-oxfile/
 dish: "grillad oxfilé med kryddsmör och klyftpotatis"
+wine_types:
+  - { country: "Argentina", grape: "Malbec" }
+  - { region: "Ribera del Duero" }
+  - { region: "Rhonedalen" }
 hero:
   src: /assets/img/oxfile_grillad.jpg
   alt: "grillad oxfilé med tydliga grillränder och en skål sås"

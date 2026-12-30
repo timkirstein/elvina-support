@@ -88,13 +88,36 @@ module Savino
     @usage
   end
 
-  def self.pick_diverse(recommendations, count = RESULTS_PER_POST, home_country = nil)
+  # The wine types a post names in its text (front matter `wine_types`) come
+  # first, in the post's order: the reader should find "Rioja Reserva" among
+  # the cards when the text recommends it. The badge rule still holds: a named
+  # wine must have the same badge as the best candidate, else its place goes to
+  # the usual pick. The backend marks each wine with the indexes of its types
+  # (`namedTypes`), so the matching rules live in one place.
+  def self.pick_named(recommendations, count, type_count)
+    band = recommendations.map { |r| badge_band(r) }.max
+    pool = recommendations.select { |r| badge_band(r) == band }
+    (0...type_count).each_with_object([]) do |type, picked|
+      break picked if picked.length >= count
+      next if picked.any? { |r| (r['namedTypes'] || []).include?(type) }
+
+      # The first of the best: the backend lists equal scores best first
+      # (softer tannin for tenderloin). Variety must not undo that order.
+      choice = (pool - picked)
+               .select { |r| (r['namedTypes'] || []).include?(type) }
+               .max_by.with_index { |r, i| [r['score'].to_f.round(4), -i] }
+      picked << choice if choice
+    end
+  end
+
+  def self.pick_diverse(recommendations, count = RESULTS_PER_POST, home_country = nil, type_count = 0)
     return recommendations if recommendations.nil? || recommendations.length <= count
 
     best = recommendations.map { |r| r['score'].to_f }.max
     pool = recommendations.select { |r| r['score'].to_f >= best - DIVERSITY_MAX_SCORE_GAP }
-    picked = []
-    if best >= PERFECT_MATCH_MIN_SCORE
+    picked = pick_named(recommendations, count, type_count)
+    pool -= picked
+    if best >= PERFECT_MATCH_MIN_SCORE && picked.empty?
       top = pool.max_by { |r| r['score'].to_f }
       picked << top
       pool.delete(top)
@@ -137,8 +160,10 @@ module Savino
     (rec.dig('wine', 'name') || rec.dig('wine', 'id') || '').to_s
   end
 
-  def self.fetch_wines(dish, api_key)
-    cache_key  = Digest::MD5.hexdigest("se|#{dish}|100|400|#{CANDIDATE_COUNT}")
+  def self.fetch_wines(dish, api_key, wine_types = [])
+    key        = "se|#{dish}|100|400|#{CANDIDATE_COUNT}"
+    key       += "|types:#{JSON.generate(wine_types)}" unless wine_types.empty?
+    cache_key  = Digest::MD5.hexdigest(key)
     cache_file = File.join(CACHE_DIR, "#{cache_key}.json")
 
     if File.exist?(cache_file)
@@ -150,7 +175,7 @@ module Savino
 
     data = nil
     MAX_ATTEMPTS.times do |attempt|
-      data = request_wines(dish, api_key)
+      data = request_wines(dish, api_key, wine_types)
       break if data
 
       if attempt < MAX_ATTEMPTS - 1
@@ -249,7 +274,7 @@ module Savino
     nil
   end
 
-  def self.request_wines(dish, api_key)
+  def self.request_wines(dish, api_key, wine_types = [])
     uri  = URI(ENDPOINT)
     http = Net::HTTP.new(uri.host, uri.port)
     http.use_ssl      = true
@@ -258,7 +283,7 @@ module Savino
     req = Net::HTTP::Post.new(uri.path)
     req['Content-Type'] = 'application/json'
     req['X-Api-Key']    = api_key
-    req.body = JSON.generate(
+    params = {
       dishText:   dish.encode('UTF-8'),
       marketId:   'se',
       priceMin:   100,
@@ -266,7 +291,9 @@ module Savino
       maxResults: CANDIDATE_COUNT,
       # The intro is requested for the three shown wines (fetch_intro).
       skipIntro:  true
-    )
+    }
+    params[:wineTypes] = wine_types unless wine_types.empty?
+    req.body = JSON.generate(params)
     req.body.force_encoding('UTF-8')
 
     res = http.request(req)
@@ -301,7 +328,8 @@ Jekyll::Hooks.register :posts, :pre_render do |post|
   end
 
   Jekyll.logger.info 'WineFetcher:', "Fetching wines for '#{dish}'…"
-  data = Savino.fetch_wines(dish, api_key)
+  wine_types = post.data['wine_types'] || []
+  data = Savino.fetch_wines(dish, api_key, wine_types)
   next unless data
 
   # Sponsored placement (paid, labelled "Sponsrad"): shown first, on top of
@@ -316,7 +344,7 @@ Jekyll::Hooks.register :posts, :pre_render do |post|
     Jekyll.logger.info 'WineFetcher:', "Sponsored '#{sponsored.dig('wine', 'name')}' for '#{dish}'"
   end
   post.data['wine_sponsored']       = sponsored
-  post.data['wine_recommendations'] = Savino.pick_diverse(candidates, Savino::RESULTS_PER_POST, data.dig('meta', 'homeCountry'))
+  post.data['wine_recommendations'] = Savino.pick_diverse(candidates, Savino::RESULTS_PER_POST, data.dig('meta', 'homeCountry'), wine_types.length)
   post.data['wine_intro']           = Savino.fetch_intro(dish, post.data['wine_recommendations'], api_key, sponsored)
   Savino.report_picks(dish, post.data['wine_recommendations'], api_key)
   Jekyll.logger.info 'WineFetcher:', "#{post.data['wine_recommendations']&.length || 0} wines ready"

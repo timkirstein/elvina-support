@@ -7,6 +7,9 @@ date: 2026-12-30
 category: Kött
 permalink: /blogg/vin-till-oxfile-med-svampsas/
 dish: "stekt oxfilé med krämig svampsås"
+wine_types:
+  - { region: "Bourgogne", grape: "Pinot Noir" }
+  - { region: "Bordeaux", grape: "Merlot" }
 hero:
   src: /assets/img/oxfile_svampsas.jpg
   alt: "oxfilé med stekt svamp och krämig sås"
