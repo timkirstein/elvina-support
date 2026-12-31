@@ -12,3 +12,8 @@ for m in A B C D E F G; do
   render $m sq   1200 1200 "gave-$m-1200x1200.png"
   render $m port 960  1200 "gave-$m-960x1200.png"
 done
+
+# Munskänkarnas nyhetsbrev: 600×240, högst ca 150 kB.
+"$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
+  --window-size=600,240 --virtual-time-budget=6000 \
+  --screenshot="$D/munskankarna-600x240.png" "file://$D/src/munskankarna.html" >/dev/null 2>&1
